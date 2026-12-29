@@ -55,7 +55,7 @@ export const walkthroughText: ReactNode[] = [
     compare them.
   </p>,
   <p key="5">
-    Each run has 320 snapshots. Halos are identified in phase space with ROCKSTAR, modified to unbind
+    Each LX14 run has 320 snapshots. Halos are identified in phase space with ROCKSTAR, modified to unbind
     particles iteratively, and linked with Consistent-Trees. Halos need at least 20 self-bound
     particles, which gives <Tex>{r`\sim2\times10^{4}`}</Tex> subhalos per host. The circles here
     come from a simpler, spherical-overdensity style finder.

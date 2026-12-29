@@ -23,6 +23,17 @@ const reply = (status: number, error?: string) =>
   Response.json(error ? { error } : { ok: true }, { status });
 
 export async function POST(request: Request) {
+  const response = await send(request);
+  if (!request.headers.get('accept')?.includes('text/html')) return response;
+  // sent without JavaScript, so the browser shows this response as a page
+  const { error } = await response.json();
+  return new Response(
+    `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Contact | Caterpillar Project</title><body style="font:16px/1.6 sans-serif;max-width:36em;margin:4em auto;padding:0 1em"><p>${error ?? 'Your message has been sent. We will reply by email.'}</p><p>${error ? 'Go back in your browser to change your message.' : '<a href="/">Back to the website</a>'}</p>`,
+    { status: response.status, headers: { 'Content-Type': 'text/html; charset=utf-8' } },
+  );
+}
+
+async function send(request: Request) {
   const origin = request.headers.get('origin');
   if (!origin || !URL.canParse(origin) || new URL(origin).host !== request.headers.get('host'))
     return reply(403, 'Please use the form on the website.');
@@ -38,7 +49,7 @@ export async function POST(request: Request) {
   const line = (name: string) => text(name).replace(/\s+/g, ' ');
 
   // Hidden from people, so only bots fill it in.
-  if (text('website')) return reply(200);
+  if (text('leave_empty')) return reply(200);
 
   const name = line('name');
   const email = text('email');

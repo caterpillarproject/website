@@ -113,7 +113,7 @@ export function ContactForm({ initial }: { initial?: Topic }) {
       </label>
       <label className="trap" aria-hidden="true">
         Leave this empty
-        <input name="website" tabIndex={-1} autoComplete="off" />
+        <input name="leave_empty" tabIndex={-1} autoComplete="off" />
       </label>
       <div className="wide">
         <button className="button" type="submit" disabled={state === 'sending'}>

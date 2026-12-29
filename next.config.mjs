@@ -40,8 +40,28 @@ const config = {
       },
     ];
   },
+  async headers() {
+    const cache = [
+      { key: 'Cache-Control', value: 'public, max-age=86400, stale-while-revalidate=604800' },
+    ];
+    return [
+      {
+        source: '/:path*',
+        headers: [
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+          { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
+        ],
+      },
+      // Kept for a day by browsers: give a file a new name when its format changes.
+      { source: '/data/:path*', headers: cache },
+      { source: '/img/:path*', headers: cache },
+    ];
+  },
   async rewrites() {
     return [
+      { source: '/docs.md', destination: '/llms.mdx/docs.md' },
       { source: '/docs/:path*.md', destination: '/llms.mdx/docs/:path*.md' },
       { source: '/docs/:path*.txt', destination: '/llms.mdx/docs/:path*.txt' },
     ];

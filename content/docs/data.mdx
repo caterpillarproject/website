@@ -12,7 +12,7 @@ Caterpillar data is available by request. Please contact [Alexander Ji](http://w
 
 ## Particle Data
 
-The core N-body code used to run Caterpillar was a combination of `P-Gadget3` and `Gadget-4`.  The output of the simulation runs is the typical Gadget HDF5 output and should be compatible with all other downstream post-processing tools available in the community. These outputs are available at all 320 snapshots of the simulation from z = 127 to z = 0 with &lt; 50 Myr resolution from z = 6 to z = 0.
+The core N-body code used to run Caterpillar was a combination of `P-Gadget3` and `Gadget4`. The output of the simulation runs is the typical Gadget HDF5 output and should be compatible with all other downstream post-processing tools available in the community. The LX14 runs have 320 snapshots from z = 46 to z = 0, spaced by \~50 Myr after z = 6. The lower-resolution runs have 256.
 
 For details, please see either our [flagship paper](https://doi.org/10.3847/0004-637X/818/1/10) or our [technical pages](/docs/technical/basic-approach).
 
@@ -60,7 +60,7 @@ Use the following legend to determine the parameters of the run:
 ```
 H1387186_EB_Z127_P7_LN7_LX12_O4_NV4
   H1387186    # halo rockstar id from parent simulation
-  EB          # initial conditions type, 'B' for box" etc.
+  EB          # initial conditions type, 'B' for box, 'E' for ellipsoid, 'C' for convex hull
   Z127        # starting redshift (z = 127)
   P7          # padding parameters (2^7)^3
   LN7         # level_min used in MUSIC (2^7)^3
@@ -156,4 +156,4 @@ The LX14 list has 318 rows, but the LX14 runs have 320 snapshots. It matches the
 
 </Callout>
 
-Gentle reminder that the expansion factor, a = 1/(1+redshift), the index of the expansion factor in the above files is the snapshot number (it is 0 indexed, e.g. the first row in the expansion list file is the the expansion factor of snapshot\_000, so for snapshot 0, the redshift is... 1/0.021276596 - 1 \~46).
+The files list the expansion factor, a = 1/(1 + z), one row per snapshot and starting from snapshot 0. For example, the first row is 0.021276596, so snapshot\_000 is at z = 1/0.021276596 - 1 = 46.

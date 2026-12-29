@@ -1,0 +1,3 @@
+overrides:
+  # rehype-katex and remark-math ask for an older version with a known flaw
+  katex: ^0.19.4

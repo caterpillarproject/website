@@ -353,8 +353,9 @@ export function MethodExplorer({
     setFollowed(i);
     setShapeKey(geometry(method.follow[i].region).shape);
     if (needsHalo) {
-      setProgress(0);
-      setPlaying(true);
+      const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      setProgress(still ? 1 : 0);
+      setPlaying(!still);
     }
   };
 

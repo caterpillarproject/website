@@ -9,8 +9,8 @@ description: Load halo catalogues, merger trees and particle data in Python.
 Two helpful libraries are our modules and analysis tools.
 
 ```bash
-git clone https://github.com/caterpillarproject/modules.git    # Python 2.7+
-git clone https://github.com/caterpillarproject/analysis.git   # Python 2.7+
+git clone https://github.com/caterpillarproject/modules.git    # Python 2.7
+git clone https://github.com/caterpillarproject/analysis.git   # Python 2.7
 ```
 
 Add these to your `PYTHONPATH` environment variable, e.g. for `.cshrc` add:
@@ -20,11 +20,11 @@ setenv PYTHONPATH /path/to/modules:$PYTHONPATH
 setenv PYTHONPATH /path/to/analysis:$PYTHONPATH
 ```
 
-Lastly you will need to install `asciitable`, `h5py` and `pandas`.
+Lastly you will need to install `asciitable`, `h5py`, `matplotlib` and `pandas`.
 
-<Callout type="success">
+<Callout type="warn" title="Python 2.7 only">
 
-These tools aren't critical, but they may make your life a lot easier.
+The modules use Python 2 syntax and the pandas `.ix` indexer, so they need Python 2.7 and a pandas version below 1.0. They are optional: the catalogues and snapshots can be read with any tool that supports their formats.
 
 </Callout>
 
@@ -133,7 +133,7 @@ tree = all_trees[zoomid]
 mainbranch = tree.getMainBranch()
 
 # we also have a short hand version:
-# mainbranch = htils.get_mainbranch(hpath)
+# mainbranch = htils.get_main_branch(hpath)
 # which is very fast and skips the reading of the entire progenitor tree if you don't need it
 # see further down this page for more options
 # output the main branch virial mass
@@ -214,7 +214,7 @@ import numpy as np
 hid = 1387186
 lx = 14
 
-hpath = htils.hid_hpath_lx(hid,lx)
+hpath = htils.get_hpath_lx(hid,lx)
 
 # select the last snapshot (z = 0)
 snapshot = htils.get_lastsnap(hpath)
@@ -222,23 +222,23 @@ snapshot = htils.get_lastsnap(hpath)
 # load rockstar id of the host halo
 zoomid = htils.load_zoomid(hpath)
 
-# Load every tree (VERY slow)
+# Load every tree (this is slow)
 trees = htils.load_mtc(hpath)
 
 # Just look at the first tree
-# tree = cat[0]
-# You can access all trees via: cat[0], cat[1] etc.
+# tree = trees[0]
+# You can access all trees via: trees[0], trees[1] etc.
 
 # If you want to load the tree for a particular ID from the rockstar catalogue
-trees = htils.load_mtc(haloids=[zoomid]) # in this case the host (quite slow)
-tree = cat[0] # tree will contain all progenitors, including subhalos
+trees = htils.load_mtc(hpath,haloids=[zoomid]) # in this case the host (quite slow)
+tree = trees[0] # tree will contain all progenitors, including subhalos
 
 # Just say you want to index the merger tree by the z = 0 root rockstar id
 # (i.e. the base of the tree). This is quite powerful because you might select
 # halos of interest in the rockstar catalogue then want to know, just for those
 # what their merger tree is (e.g. say you just want dwarf systems of a particular size)
 
-trees = htils.load_mtc(haloids=[zoomid],indexbyrsid=True)
+trees = htils.load_mtc(hpath,haloids=[zoomid],indexbyrsid=True)
 tree = trees[zoomid]
 
 # You can just loop through rockstar ids (if you gave it more than one id above)
@@ -251,28 +251,13 @@ main_branch = tree.getMainBranch()
 # print mass evolution
 for mass,scale in zip(main_branch['mvir'],main_branch['scale']):
    print "%3.2f: %3.2e" % (scale,mass)
-
-# output
-1.00: 2.86e+14
-0.99: 2.89e+14
-0.98: 2.90e+14
-0.97: 2.90e+14
-0.95: 2.88e+14
-0.94: 2.86e+14
-0.93: 2.83e+14
-0.92: 2.80e+14
-0.91: 2.76e+14
-0.90: 2.73e+14
-0.89: 2.64e+14
-0.88: 2.47e+14 ...
-
 ```
 
 A function to find the descendant branch of any halo in merger tree catalogue. You should use it as follows:
 
 ```python
 # get a tree of interest
-mtc = haloutils.load_zoom_mtc(hpath)
+mtc = htils.load_zoom_mtc(hpath)
 host = mtc.Trees[0]
 
 # make a dictionary that maps ids to rows
@@ -315,22 +300,20 @@ header.hubble         header.omega0
 
 Be sure to divide the relevant quantities (pos, rvir etc.) by `header.hubble`.
 
-If you wanted to get the positions of all the particles for a specific halo (or any block).
+To get the positions of all the particles in a specific halo, subhalos included, look up their ids in the `ROCKSTAR` catalogue first:
 
 ```python
-pos = htils.load_partblock(hpath,zoomid,"POS ") # units Mpc/h
+snapshot = htils.get_lastsnap(hpath)
+zoomid = htils.load_zoomid(hpath)
+halos = htils.load_rscat(hpath,snapshot)
+
+ids = np.sort(halos.get_all_particles_from_halo(zoomid)) # must be in order
+pos = htils.load_partblock(hpath,snapshot,"POS ",parttype=1,ids=ids) # units Mpc/h
 # "VEL ", "ID  ", "MASS" etc. also work (notice the space)
-# check readsnapshots/readsnapHDF5.py for the other block names
+# check readsnapshots/readsnapHDF5_greg.py for the other block names
 # you can call in the caterpillar modules
 
 print pos*1000. # kpc/h
-
-# output
-[ 32085.45117188  57312.79296875  44314.35546875]
-[ 27002.18554688  10062.73242188   9899.70019531]
-[ 26711.08789062   9560.22460938  10165.18847656]
-[ 49757.3515625   21470.00195312   6461.90917969]
-...
 ```
 
 If you want to read in the entire block, use the following:
@@ -340,7 +323,7 @@ import haloutils as htils
 
 hid = 1387186
 lx = 14
-hpath = htils.hid_hpath_lx(hid,lx)
+hpath = htils.get_hpath_lx(hid,lx)
 
 pos = htils.load_partblock(hpath,319,"POS ")
 mass = htils.load_partblock(hpath,319,"MASS")
@@ -352,8 +335,8 @@ Note that the mass block will have different values depending on how many layers
 
 </Callout>
 
-If you wanted just the ids for a selection of particle ids:
+If you already have a list of particle ids, sort it first. This works on snapshots that are ordered by id:
 
 ```python
-pos = htils.load_partblock(hpath,zoomid,"POS ",partids=[listofids]) # units Mpc/h
+pos = htils.load_partblock(hpath,319,"POS ",parttype=1,ids=np.sort(listofids)) # units Mpc/h
 ```

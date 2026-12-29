@@ -79,6 +79,7 @@ export function HaloResults({
   from = 1,
   text,
   maths,
+  heading: Heading = 'h3',
 }: {
   show: Figure[];
   /** Number of the first figure. */
@@ -86,6 +87,8 @@ export function HaloResults({
   /** Title and caption of each figure, typeset on the server. */
   text: Partial<Record<Figure, { title: string; caption: ReactNode }>>;
   maths: ResultMaths;
+  /** Level of the figure titles. */
+  heading?: 'h2' | 'h3';
 }) {
   const place = useRef<HTMLDivElement>(null);
   const [data, setData] = useState<Data | null>(null);
@@ -331,7 +334,7 @@ export function HaloResults({
           return (
             <figure key={figure} id={`figure-${figure}`}>
               <div className="results-head">
-                <h3>{about?.title}</h3>
+                <Heading>{about?.title}</Heading>
                 {views[figure].length > 0 && (
                   <div className="choice" role="group" aria-label={`Panel: ${about?.title}`}>
                     {views[figure].map((name, v) => (

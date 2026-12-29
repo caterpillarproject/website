@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import type { CSSProperties } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -57,13 +58,15 @@ const byYear = Object.entries(
 );
 const busiest = Math.max(...byYear.map(([, count]) => count));
 
+export const metadata: Metadata = { alternates: { canonical: '/' } };
+
 export default function HomePage() {
   return (
     <>
       <Hero>
         <h1>The Caterpillar Project</h1>
         <p className="lead">
-          High-resolution zoom-in simulations of 35 Milky Way-mass dark matter halos, for studying the
+          High-resolution zoom-in simulations of 24 Milky Way-mass dark matter halos, for studying the
           assembly of the Galaxy and its satellites in <Tex>{String.raw`\Lambda{\rm CDM}`}</Tex>.
         </p>
         <div className="actions">
@@ -183,7 +186,7 @@ export default function HomePage() {
         <header>
           <h2>Evolution</h2>
           <p>
-            Each run has 320 snapshots, spaced by <Tex>{String.raw`\sim5\,{\rm Myr}`}</Tex> to{' '}
+            Each LX14 run has 320 snapshots, spaced by <Tex>{String.raw`\sim5\,{\rm Myr}`}</Tex> to{' '}
             <Tex>z=6</Tex> and by <Tex>{String.raw`\sim50\,{\rm Myr}`}</Tex> from then to{' '}
             <Tex>z=0</Tex>, enough to follow the orbits and disruption of low-mass satellites.
           </p>

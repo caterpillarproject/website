@@ -47,7 +47,7 @@ export default function ResultsPage() {
           curve to mark that halo in every figure, or select it to keep it marked.
         </p>
       </div>
-      <HaloResults show={figures} text={resultText} maths={resultMaths} />
+      <HaloResults heading="h2" show={figures} text={resultText} maths={resultMaths} />
       <section className="method-notes">
         <h2>Host properties</h2>
         <div>

@@ -5,6 +5,7 @@ import { paperUrl } from '@/lib/shared';
 export const metadata: Metadata = {
   title: 'Citations',
   description: 'Papers that cite the Caterpillar Project flagship paper, updated weekly.',
+  alternates: { canonical: '/citations' },
 };
 
 type Paper = (typeof citations.papers)[number];

@@ -12,7 +12,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   description: siteDescription,
-  openGraph: { siteName: appName, images: '/img/landing.jpg' },
+  openGraph: { siteName: appName, images: { url: '/img/share.jpg', width: 1200, height: 630 } },
   title: { default: appName, template: `%s | ${appName}` },
 };
 
