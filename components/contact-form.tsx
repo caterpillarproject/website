@@ -1,6 +1,7 @@
 'use client';
 
 import { type FormEvent, useRef, useState } from 'react';
+import { track } from '@/lib/analytics';
 import { type Topic, isTopic, limits, positions, topics } from '@/lib/contact';
 
 export function ContactForm({ initial }: { initial?: Topic }) {
@@ -36,7 +37,10 @@ export function ContactForm({ initial }: { initial?: Topic }) {
     setState('sending');
     try {
       const response = await fetch('/api/contact', { method: 'POST', body: form });
-      if (response.ok) return setState('sent');
+      if (response.ok) {
+        track('contact_message_sent', { topic });
+        return setState('sent');
+      }
       const body = await response.json().catch(() => null);
       setError(body?.error ?? 'Your message could not be sent. Please try again.');
     } catch {

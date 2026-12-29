@@ -1,5 +1,6 @@
 'use client';
 
+import { track } from '@/lib/analytics';
 import { type ReactNode, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import table from '@/content/halo-table.json';
 import { type Curve, Plot, type Point, type Series } from './plot';
@@ -400,7 +401,11 @@ export function HaloResults({
                   </li>
                 )}
                 <li>
-                  <a href={`/files/results/${files[figure][view]}.csv`} download>
+                  <a
+                    href={`/files/results/${files[figure][view]}.csv`}
+                    download
+                    onClick={() => track('csv_downloaded', { file: files[figure][view] })}
+                  >
                     Download CSV
                   </a>
                 </li>

@@ -18,8 +18,11 @@ const site = 'https://caterpillarproject.org';
 /** @type {import('next').NextConfig} */
 const config = {
   reactStrictMode: true,
+  // PostHog's addresses end with a slash; the redirect below keeps the usual behaviour elsewhere
+  skipTrailingSlashRedirect: true,
   async redirects() {
     return [
+      { source: '/:path((?!relay/).+)/', destination: '/:path', permanent: true },
       // old docs domain
       ...Object.entries(movedDocs).map(([source, to]) => ({
         source,
@@ -61,6 +64,10 @@ const config = {
   },
   async rewrites() {
     return [
+      // visit counts, see lib/analytics.ts
+      { source: '/relay/static/:path*', destination: 'https://us-assets.i.posthog.com/static/:path*' },
+      { source: '/relay/array/:path*', destination: 'https://us-assets.i.posthog.com/array/:path*' },
+      { source: '/relay/:path*', destination: 'https://us.i.posthog.com/:path*' },
       { source: '/docs.md', destination: '/llms.mdx/docs.md' },
       { source: '/docs/:path*.md', destination: '/llms.mdx/docs/:path*.md' },
       { source: '/docs/:path*.txt', destination: '/llms.mdx/docs/:path*.txt' },

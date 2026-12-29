@@ -1,3 +1,6 @@
 overrides:
   # rehype-katex and remark-math ask for an older version with a known flaw
   katex: ^0.19.4
+# a dependency of posthog-js whose install script only prints a message
+allowBuilds:
+  core-js: false
