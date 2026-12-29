@@ -25,18 +25,17 @@ export default function MethodPage() {
         <h2>About this view</h2>
         <div>
           <p>
-            The particles come from a small simulation made for this page. It starts from the same
-            pattern of density ripples as the project&apos;s parent run, so the same halos form in
+            The view is drawn from small simulations made for this page. The parent starts from the
+            same pattern of density ripples as the project&apos;s own, so the same halos form in
             almost the same places. It uses 256<sup>3</sup> particles instead of 1,024<sup>3</sup>,
-            a simpler gravity solver, and starts at redshift 63 instead of 127. The volume shows
-            40,000 of its 17 million particles.
+            of which about 110,000 are drawn.
           </p>
           <p>
-            The project tested ellipsoids, boxes and convex hulls at several sizes. The sphere is
-            here only for comparison. Region shapes and the dashed contamination circle are measured from that small run, so
-            they differ from the project&apos;s own. Halo properties, resolution levels and the clear
-            distances for LX11 to LX14 are from <a href={paperUrl}>Griffen et al. (2016)</a>. In the
-            real runs, resolution falls in steps between the region and the parent, not all at once.
+            Cat-1, Cat-3 and Cat-12 were then run again with up to 512 times more particles. These
+            show how the method works, not the project&apos;s results: the finer ripples are new, so
+            the small clumps differ from the published halos. The numbers for the project&apos;s runs
+            are from <a href={paperUrl}>Griffen et al. (2016)</a>. The project tested ellipsoids,
+            boxes and convex hulls; the sphere is here only for comparison.
           </p>
           <p>
             <Link href="/docs/technical/basic-approach">Read the technical documentation</Link>
