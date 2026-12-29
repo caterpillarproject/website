@@ -1,0 +1,80 @@
+---
+title: "Overview & Basic Approach"
+icon: Telescope
+description: Volume, mass resolution, halo selection and the properties of the first 24 halos.
+---
+
+## Overview
+
+The [interactive walkthrough](/#method) on the homepage shows each step of the method with a small working simulation.
+
+The general approach of Caterpillar was that of the zoom-in technique adopted by many other groups, albeit with a few differences. We performed a much, much larger search for optimal computer parameters to ensure that contamination volumes are as large as possible without great cost. We also implemented iterative unbinding in `ROCKSTAR` which we found to be critical in identifying halos at the highest resolution simulations, particularly on highly radial orbits.
+
+![Caterpillar halos were drawn from a parent simulation and re-simulated at high resolution.](/img/docs/zoom_technique.jpg)
+
+## Considerations
+
+### Volume
+
+The volume of the parent simulation was selected to be 100 Mpc/h as this allows for roughly \~6500 Milky Way-sized (i.e. $10^{12} M_\odot$) systems to be found. After a gentle selection over local environment (i.e. making sure no halos were near clusters) 2122 candidates were used to select *Caterpillar* candidates.
+
+### Mass Resolution
+
+We required a resolution which allowed us to resolve $10^{12} M_\odot$ halos with 10,000 particles so as to construct well defined lagrangian volumes. This resulted in us selecting a resolution of $1024^3$ or a particle mass of $1.22 \times 10^{8} M_\odot$ ($8.2 \times 10^{7} M_\odot/h$) .
+
+### Halo Selection
+
+We selected halos with the following environmental requirements:
+
+* halos between $0.7 - 3 \times 10^{12} M_\odot$ (6564 candidates)
+* no halos larger than $7 \times 10^{13} M_\odot$ within 7 Mpc
+* no halos of more than half the host's mass within 2.8 Mpc (2122 candidates)
+* no major merger (1:3 mass ratio) since $z = 0.05$
+
+This is roughly in line with Tollerud et al. (2012), Boylan-Kolchin et al. (2013), Fardal et al. (2013), Pfiffel et al. (2013), Li & White (2008), van der Marel et al. (2012), Karachentsev et al. (2004) and Tikhonov & Klypin (2009). This avoids Milky Way-sized systems near clusters but does not make them overly isolated necessarily. Halos were also selected to not be preferentially near the very edge of the simulation volume as a matter of convenience. The first 24 *Caterpillar* halos are highlighted within the parent volume below.
+
+![The parent simulation volume with the first 24 Caterpillar halos circled.](/img/docs/parentsim_withlocs.jpg)
+
+### Temporal Resolution
+
+The time steps were set to be log of the expansion factor, following a similar convention to that used by the *Millennium* and *Millennium-II* simulations. See the [snapshot-redshift key](/docs/data#snapshot-redshift-key) for the zoom-in runs and the [parent simulation snapshots](/docs/technical/parent-simulation#snapshots) for the parent volume.
+
+## Halo Properties
+
+<Callout type="info">
+
+Nearly all of the following can be found in our flagship paper [Griffen et al. (2016)](https://iopscience.iop.org/article/10.3847/0004-637X/818/1/10/pdf).
+
+</Callout>
+
+### Halo Profiles
+
+![Normalised density profiles of the first 24 halos, with residuals from the fits below.](/img/docs/halo_profiles.png)
+
+### Accretion History
+
+![Mass evolution of the first 24 Caterpillar halos against scale factor.](/img/docs/mass_history.png)
+
+### Subhalos
+
+![Subhalo abundance by maximum circular velocity, mass and radius for each halo, compared with Aquarius Aq-A2.](/img/docs/subhalos.png)
+
+### Convergence
+
+![Projected dark matter density of Cat-1 at four increasing resolutions, LX11 to LX14.](/img/docs/convergence-images.png)
+
+![Convergence of the density profile and subhalo velocity function across LX11 to LX14.](/img/docs/convergence.png)
+
+### Mass-Concentration
+
+![Concentration-mass relation of the 24 halos relative to the parent simulation.](/img/docs/concentration.png)
+
+### Relaxed
+
+![Table of relaxed classification and Einasto profile parameters for the first 24 halos.](/img/docs/caterpillar_relaxed_classification.png)
+
+### Properties at Each Resolution
+
+![Table of halo properties at each resolution, Cat-1 to Cat-12.](/img/docs/caterpillar_convergence1.png)
+
+![Table of halo properties at each resolution, Cat-13 to Cat-24.](/img/docs/caterpillar_convergence2.png)

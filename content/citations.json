@@ -1,0 +1,2396 @@
+{
+  "updated": "2026-12-29",
+  "papers": [
+    {
+      "id": "W7254146407",
+      "title": "The Black Hole Landscape through Cosmic Times",
+      "authors": [
+        "Federico Angeloni"
+      ],
+      "authorCount": 1,
+      "venue": "Cineca Institutional Research Information System (Tor Vergata University)",
+      "type": "dissertation",
+      "year": 2026,
+      "date": "2026-12-21",
+      "url": "https://doi.org/10.58015/angeloni-federico_phd2026-12-21"
+    },
+    {
+      "id": "W7252496516",
+      "title": "Updated estimate of the Milky Way virial mass from dwarf galaxy satellite kinematics",
+      "authors": [
+        "Andrey V. Kravtsov"
+      ],
+      "authorCount": 1,
+      "venue": "arXiv",
+      "type": "preprint",
+      "year": 2026,
+      "date": "2026-12-14",
+      "url": "https://doi.org/10.48550/arxiv.2612.23194"
+    },
+    {
+      "id": "W7167579870",
+      "title": "Pebbles to Gems. Intermediate-mass black holes in the first star clusters",
+      "authors": [
+        "Benedetta Mestichelli",
+        "Manuel Arca Sedda",
+        "Marta Volonteri"
+      ],
+      "authorCount": 12,
+      "venue": "Astronomy and Astrophysics",
+      "type": "article",
+      "year": 2026,
+      "date": "2026-12-07",
+      "url": "https://doi.org/10.1051/0004-6361/202661842"
+    },
+    {
+      "id": "W7160250768",
+      "title": "NEFERTITI: Linking Early Galaxy Formation to the Assembly of the Milky Way",
+      "authors": [
+        "Ioanna Koutsouridou",
+        "Stefania Salvadori",
+        "Ása Skúladóttir"
+      ],
+      "authorCount": 8,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2026,
+      "date": "2026-11-17",
+      "url": "https://doi.org/10.3847/1538-4357/aeb7e7"
+    },
+    {
+      "id": "W7139950815",
+      "title": "ID-MAGE. II. The Star-forming Satellites of Low-mass Hosts",
+      "authors": [
+        "Laura E. Hunter",
+        "Burçin Mutlu-Pakdil",
+        "Michael B. Farnell"
+      ],
+      "authorCount": 17,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2026,
+      "date": "2026-11-06",
+      "url": "https://doi.org/10.3847/1538-4357/aeacd4"
+    },
+    {
+      "id": "W7220933043",
+      "title": "Spectroscopic Confirmation of the Milky Way Satellites Boötes V and Leo Minor I and the LMC Satellite DELVE 2: Three Small Ultra-Faint Dwarf Galaxies",
+      "authors": [
+        "William Cerny",
+        "Marla C. Geha",
+        "J. D. Simon"
+      ],
+      "authorCount": 25,
+      "venue": "arXiv",
+      "type": "preprint",
+      "year": 2026,
+      "date": "2026-10-05",
+      "url": "https://doi.org/10.48550/arxiv.2610.07182"
+    },
+    {
+      "id": "W7215748712",
+      "title": "Which Milky Way Streams Make the Best Dark Matter Detectors?",
+      "authors": [
+        "Vedant Chandra",
+        "Charlie Conroy",
+        "Risa H. Wechsler"
+      ],
+      "authorCount": 10,
+      "venue": "arXiv",
+      "type": "preprint",
+      "year": 2026,
+      "date": "2026-09-30",
+      "url": "https://doi.org/10.48550/arxiv.2610.00456"
+    },
+    {
+      "id": "W7125224053",
+      "title": "SIRIUS: Dark matter cusp evolution in dense dwarf galaxies",
+      "authors": [
+        "Katsuhiro Kaneko",
+        "Takayuki R. Saitoh",
+        "Yutaka Hirai"
+      ],
+      "authorCount": 4,
+      "venue": "Publications of the Astronomical Society of Japan",
+      "type": "article",
+      "year": 2026,
+      "date": "2026-09-29",
+      "url": "https://doi.org/10.1093/pasj/psag125"
+    },
+    {
+      "id": "W4416951181",
+      "title": "Bursty star formation, chemical enrichment, and star cluster formation in numerical analogues of GN-z11",
+      "authors": [
+        "Takayuki R. Saitoh",
+        "Yutaka Hirai",
+        "Michiko S. Fujii"
+      ],
+      "authorCount": 4,
+      "venue": "Publications of the Astronomical Society of Japan",
+      "type": "article",
+      "year": 2026,
+      "date": "2026-08-20",
+      "url": "https://doi.org/10.1093/pasj/psag101"
+    },
+    {
+      "id": "W7162397569",
+      "title": "JWST lensed quasar dark matter survey. III. Dark matter sensitive flux ratios and warm dark matter constraint from the full sample",
+      "authors": [
+        "Ryan E. Keeley",
+        "Anna M Nierenberg",
+        "Daniel Gilman"
+      ],
+      "authorCount": 27,
+      "venue": "Physical Review D",
+      "type": "article",
+      "year": 2026,
+      "date": "2026-08-18",
+      "url": "https://doi.org/10.1103/53tj-sjlg"
+    },
+    {
+      "id": "W7165639928",
+      "title": "Mass distribution of population III star clusters: A-SLOTH predictions for JWST observability",
+      "authors": [
+        "Veronika Lipatova",
+        "Simon C. O. Glover",
+        "Ralf Stephan Klessen"
+      ],
+      "authorCount": 4,
+      "venue": "Astronomy and Astrophysics",
+      "type": "article",
+      "year": 2026,
+      "date": "2026-07-30",
+      "url": "https://doi.org/10.1051/0004-6361/202660431"
+    },
+    {
+      "id": "W7164857547",
+      "title": "TOPoS: VII. Age−metallicity relation in the Galactic halo and assembly of the Milky Way",
+      "authors": [
+        "Piercarlo Bonifacio",
+        "Yveline Lebreton",
+        "Ioanna Koutsouridou"
+      ],
+      "authorCount": 11,
+      "venue": "Astronomy and Astrophysics",
+      "type": "article",
+      "year": 2026,
+      "date": "2026-07-21",
+      "url": "https://doi.org/10.1051/0004-6361/202660236"
+    },
+    {
+      "id": "W4417086431",
+      "title": "Testing Warm Dark Matter with Kinematics of the Smallest Galaxies",
+      "authors": [
+        "M. Sten Delos",
+        "Niusha Ahvazi",
+        "Andrew Benson"
+      ],
+      "authorCount": 3,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2026,
+      "date": "2026-07-20",
+      "url": "https://doi.org/10.3847/1538-4357/ae7bed"
+    },
+    {
+      "id": "W4416236398",
+      "title": "A Unified Dark-matter-driven Relativistic Bondi Route to Black Hole Growth from Stellar to Supermassive Scales",
+      "authors": [
+        "C. Chen",
+        "Feng-Li Lin"
+      ],
+      "authorCount": 2,
+      "venue": "The Astrophysical Journal Letters",
+      "type": "article",
+      "year": 2026,
+      "date": "2026-04-17",
+      "url": "https://doi.org/10.3847/2041-8213/ae5954"
+    },
+    {
+      "id": "W4415914929",
+      "title": "A Comparison of Galacticus and COZMIC WDM Subhalo Populations",
+      "authors": [
+        "Jack Lonergan",
+        "Andrew Benson",
+        "Xiaolong Du"
+      ],
+      "authorCount": 3,
+      "venue": "The Open Journal of Astrophysics",
+      "type": "article",
+      "year": 2026,
+      "date": "2026-03-10",
+      "url": "https://doi.org/10.33232/001c.158826"
+    },
+    {
+      "id": "W7131673465",
+      "title": "SIRIUS: The relation between the diversity of dwarf galaxies and their formation histories",
+      "authors": [
+        "Chi-Hong Lin",
+        "Michiko S. Fujii",
+        "Takayuki R. Saitoh"
+      ],
+      "authorCount": 4,
+      "venue": "arXiv",
+      "type": "preprint",
+      "year": 2026,
+      "date": "2026-02-25",
+      "url": "https://doi.org/10.48550/arxiv.2602.22206"
+    },
+    {
+      "id": "W4411330650",
+      "title": "Superfluid dark matter",
+      "authors": [
+        "Lasha Berezhiani",
+        "Giordano Cintia",
+        "Valerio De Luca"
+      ],
+      "authorCount": 4,
+      "venue": "Physics Reports",
+      "type": "article",
+      "year": 2026,
+      "date": "2026-02-16",
+      "url": "https://doi.org/10.1016/j.physrep.2026.02.001"
+    },
+    {
+      "id": "W7124712038",
+      "title": "TiNy Titans H I: Discovering Satellites via H I Gas in an Isolated, Compact Group of Dwarf Galaxies",
+      "authors": [
+        "Sabrina Stierwalt",
+        "Nicholas M. Luber",
+        "Zelie Goldberg Little"
+      ],
+      "authorCount": 10,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2026,
+      "date": "2026-01-19",
+      "url": "https://doi.org/10.3847/1538-4357/ae23cc"
+    },
+    {
+      "id": "W7169190953",
+      "title": "Constrained simulations of the local universe as a laboratory for precision cosmology and astrophysics",
+      "authors": [
+        "Richard Stiskalek"
+      ],
+      "authorCount": 1,
+      "venue": "Oxford University Research Archive (ORA) (University of Oxford)",
+      "type": "dissertation",
+      "year": 2026,
+      "date": "2026-01-01",
+      "url": "https://doi.org/10.5287/ora-kq6dp4a1m"
+    },
+    {
+      "id": "W4416764227",
+      "title": "An accurate comprehensive approach to substructure – IV. Dynamical friction",
+      "authors": [
+        "Eduard Salvador-Solé",
+        "Alberto Manrique",
+        "Andreu Rocamora"
+      ],
+      "authorCount": 3,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2025,
+      "date": "2025-11-27",
+      "url": "https://doi.org/10.1093/mnras/staf2099"
+    },
+    {
+      "id": "W4414928917",
+      "title": "What Sets the Metallicity of Ultra-Faint Dwarfs?",
+      "authors": [
+        "Vance Wheeler",
+        "Andrey V. Kravtsov",
+        "Anirudh Chiti"
+      ],
+      "authorCount": 5,
+      "venue": "The Open Journal of Astrophysics",
+      "type": "article",
+      "year": 2025,
+      "date": "2025-10-08",
+      "url": "https://doi.org/10.33232/001c.145734"
+    },
+    {
+      "id": "W4413392252",
+      "title": "Excess of substructure due to primordial black holes",
+      "authors": [
+        "P. E. Colazo",
+        "Nelson D. Padilla",
+        "Federico A. Stasyszyn"
+      ],
+      "authorCount": 3,
+      "venue": "Astronomy and Astrophysics",
+      "type": "article",
+      "year": 2025,
+      "date": "2025-09-26",
+      "url": "https://doi.org/10.1051/0004-6361/202555582"
+    },
+    {
+      "id": "W7144799135",
+      "title": "矮小銀河の高次速度モーメントの解析に基づく暗黒物質の性質の解明",
+      "authors": [
+        "Dafa Wardana"
+      ],
+      "authorCount": 1,
+      "venue": "Institutional Repositories DataBase (IRDB)",
+      "type": "dissertation",
+      "year": 2025,
+      "date": "2025-09-25",
+      "url": "https://openalex.org/W7144799135"
+    },
+    {
+      "id": "W4414383399",
+      "title": "A statistical look on kinematic planes of satellite galaxies I: frequency and properties in TNG50 MW/M31-like galaxies",
+      "authors": [
+        "Matías Gámez-Marín",
+        "Rosa Domínguez-Tenreiro",
+        "Isabel Santos-Santos"
+      ],
+      "authorCount": 4,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2025,
+      "date": "2025-09-22",
+      "url": "https://doi.org/10.1093/mnras/staf1599"
+    },
+    {
+      "id": "W4414145536",
+      "title": "Assessing subhalo finders in cosmological hydrodynamical simulations",
+      "authors": [
+        "Victor J. Forouhar Moreno",
+        "John C Helly",
+        "Robert J. McGibbon"
+      ],
+      "authorCount": 8,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2025,
+      "date": "2025-09-09",
+      "url": "https://doi.org/10.1093/mnras/staf1478"
+    },
+    {
+      "id": "W4417409373",
+      "title": "Updated bounds on ultra-light dark matter from the tiniest galaxies",
+      "authors": [
+        "Simon May",
+        "Neal Dalal",
+        "Andrey V. Kravtsov"
+      ],
+      "authorCount": 3,
+      "venue": "arXiv",
+      "type": "preprint",
+      "year": 2025,
+      "date": "2025-09-02",
+      "url": "https://doi.org/10.48550/arxiv.2509.02781"
+    },
+    {
+      "id": "W4412993668",
+      "title": "Identifying Dwarfs of MC Analog GalaxiEs (ID-MAGE): The Search for Satellites around Low-mass Hosts",
+      "authors": [
+        "Laura Congreve Hunter",
+        "Burçin Mutlu-Pakdil",
+        "David J. Sand"
+      ],
+      "authorCount": 14,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2025,
+      "date": "2025-08-05",
+      "url": "https://doi.org/10.3847/1538-4357/ade9a4"
+    },
+    {
+      "id": "W4412845238",
+      "title": "The NGC 3109 Satellite System: The First Systematic Resolved Search for Dwarf Galaxies Around an SMC-mass Host",
+      "authors": [
+        "Amandine Doliva-Dolinsky",
+        "Burçin Mutlu-Pakdil",
+        "Denija Crnojević"
+      ],
+      "authorCount": 40,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2025,
+      "date": "2025-08-01",
+      "url": "https://doi.org/10.3847/1538-4357/ade9b8"
+    },
+    {
+      "id": "W4411447986",
+      "title": "Dark matter substructure: A lensing perspective",
+      "authors": [
+        "Charles Gannon",
+        "Anna M Nierenberg",
+        "Andrew Benson"
+      ],
+      "authorCount": 6,
+      "venue": "Physical Review D",
+      "type": "article",
+      "year": 2025,
+      "date": "2025-07-17",
+      "url": "https://doi.org/10.1103/kk2n-q4ps"
+    },
+    {
+      "id": "W4411326414",
+      "title": "EDEN: Exploring Disks Embedded in N-body Simulations of Milky Way–mass Halos from Symphony",
+      "authors": [
+        "Yunchong Wang",
+        "Philip Mansfield",
+        "Ethan O. Nadler"
+      ],
+      "authorCount": 7,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2025,
+      "date": "2025-06-16",
+      "url": "https://doi.org/10.3847/1538-4357/adcfa3"
+    },
+    {
+      "id": "W4408216887",
+      "title": "Constraints on blue and red tilted primordial power spectra using dwarf galaxy properties",
+      "authors": [
+        "Ariane Dekker",
+        "Andrey V. Kravtsov"
+      ],
+      "authorCount": 2,
+      "venue": "Physical Review D",
+      "type": "article",
+      "year": 2025,
+      "date": "2025-03-05",
+      "url": "https://doi.org/10.1103/physrevd.111.063516"
+    },
+    {
+      "id": "W4407081010",
+      "title": "Dark Galactic Subhalos and the Gaia Snail",
+      "authors": [
+        "Daniel Gilman",
+        "Jo Bovy",
+        "Neige Frankel"
+      ],
+      "authorCount": 4,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2025,
+      "date": "2025-02-03",
+      "url": "https://doi.org/10.3847/1538-4357/ada963"
+    },
+    {
+      "id": "W4406766248",
+      "title": "Discovery and Spectroscopic Confirmation of Aquarius III: A Low-mass Milky Way Satellite Galaxy",
+      "authors": [
+        "William Cerny",
+        "Anirudh Chiti",
+        "Marla C. Geha"
+      ],
+      "authorCount": 40,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2025,
+      "date": "2025-01-23",
+      "url": "https://doi.org/10.3847/1538-4357/ad8eba"
+    },
+    {
+      "id": "W7118069192",
+      "title": "Predicting infall time of Milky Way satellites via machine learning",
+      "authors": [
+        "S.-W. Kim",
+        "Myoungwon Jeon",
+        "Seongjun Hyung"
+      ],
+      "authorCount": 3,
+      "venue": "Publications of the Astronomical Society of Japan",
+      "type": "article",
+      "year": 2025,
+      "date": "2025-01-02",
+      "url": "https://doi.org/10.1093/pasj/psaf145"
+    },
+    {
+      "id": "W7115030836",
+      "title": "Studies of Cosmic Strings and Superfluid Dark Matter",
+      "authors": [
+        "Aline Favero"
+      ],
+      "authorCount": 1,
+      "venue": "eScholarship@McGill (McGill)",
+      "type": "dissertation",
+      "year": 2025,
+      "date": "2025-01-01",
+      "url": "https://doi.org/10.82308/27014"
+    },
+    {
+      "id": "W4405598522",
+      "title": "On the dark matter content of ultra-diffuse galaxies",
+      "authors": [
+        "Andrey V. Kravtsov"
+      ],
+      "authorCount": 1,
+      "venue": "The Open Journal of Astrophysics",
+      "type": "article",
+      "year": 2024,
+      "date": "2024-12-19",
+      "url": "https://doi.org/10.33232/001c.127487"
+    },
+    {
+      "id": "W4405122350",
+      "title": "A Census of Dwarf Galaxy Satellites around LMC-mass Galaxy NGC 2403*",
+      "authors": [
+        "Jeffrey L. Carlin",
+        "David J. Sand",
+        "Burçin Mutlu-Pakdil"
+      ],
+      "authorCount": 14,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2024,
+      "date": "2024-12-01",
+      "url": "https://doi.org/10.3847/1538-4357/ad8dcd"
+    },
+    {
+      "id": "W4404600186",
+      "title": "Temporal Evolution of the Radial Distribution of Milky Way Satellite Galaxies",
+      "authors": [
+        "Ekta Patel",
+        "Lipika Chatur",
+        "Yao-Yuan Mao"
+      ],
+      "authorCount": 3,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2024,
+      "date": "2024-11-21",
+      "url": "https://doi.org/10.3847/1538-4357/ad87ee"
+    },
+    {
+      "id": "W4404554289",
+      "title": "Exploration of Halo Substructures in Integrals-of-motion Space with Gaia Data Release 3",
+      "authors": [
+        "Haoyang Liu",
+        "Cuihua Du",
+        "Dashuang Ye"
+      ],
+      "authorCount": 5,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2024,
+      "date": "2024-11-20",
+      "url": "https://doi.org/10.3847/1538-4357/ad8352"
+    },
+    {
+      "id": "W4404028368",
+      "title": "JWST lensed quasar dark matter survey – II. Strongest gravitational lensing limit on the dark matter free streaming length to date",
+      "authors": [
+        "Ryan E. Keeley",
+        "Anna M Nierenberg",
+        "Daniel Gilman"
+      ],
+      "authorCount": 23,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2024,
+      "date": "2024-11-04",
+      "url": "https://doi.org/10.1093/mnras/stae2458"
+    },
+    {
+      "id": "W4404464074",
+      "title": "The SAGA Survey. IV. The Star Formation Properties of 101 Satellite Systems around Milky Way–mass Galaxies",
+      "authors": [
+        "Marla C. Geha",
+        "Yao-Yuan Mao",
+        "Risa H. Wechsler"
+      ],
+      "authorCount": 12,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2024,
+      "date": "2024-11-01",
+      "url": "https://doi.org/10.3847/1538-4357/ad61e7"
+    },
+    {
+      "id": "W4403118556",
+      "title": "Evaluating the variance of individual halo properties in constrained cosmological simulations",
+      "authors": [
+        "Richard Stiskalek",
+        "Harry Desmond",
+        "Julien E. G. Devriendt"
+      ],
+      "authorCount": 4,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2024,
+      "date": "2024-10-04",
+      "url": "https://doi.org/10.1093/mnras/stae2292"
+    },
+    {
+      "id": "W4402587204",
+      "title": "The imprint of the first stars on the faint end of the white dwarf luminosity function",
+      "authors": [
+        "Bartosz Dzięcioł",
+        "Tilman Hartwig",
+        "Naoki Yoshida"
+      ],
+      "authorCount": 3,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2024,
+      "date": "2024-09-18",
+      "url": "https://doi.org/10.1093/mnras/stae2172"
+    },
+    {
+      "id": "W4400064929",
+      "title": "Gravitational waves from mergers of Population III binary black holes: roles played by two evolution channels",
+      "authors": [
+        "Boyuan Liu",
+        "Tilman Hartwig",
+        "Nina Sanches Sartorio"
+      ],
+      "authorCount": 9,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2024,
+      "date": "2024-09-11",
+      "url": "https://doi.org/10.1093/mnras/stae2120"
+    },
+    {
+      "id": "W4413904028",
+      "title": "DELVE-DEEP Survey: The Faint Satellite System of NGC 55",
+      "authors": [
+        "Jonah Medoff",
+        "Burçin Mutlu-Pakdil",
+        "Jeffrey L. Carlin"
+      ],
+      "authorCount": 27,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2024,
+      "date": "2024-09-10",
+      "url": "https://doi.org/10.3847/1538-4357/adf211"
+    },
+    {
+      "id": "W4401829463",
+      "title": "Haunted haloes: tracking the ghosts of subhaloes lost by halo finders",
+      "authors": [
+        "Benedikt Diemer",
+        "Peter Behroozi",
+        "Philip Mansfield"
+      ],
+      "authorCount": 3,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2024,
+      "date": "2024-08-22",
+      "url": "https://doi.org/10.1093/mnras/stae2007"
+    },
+    {
+      "id": "W4394838631",
+      "title": "Milky Way-est: Cosmological Zoom-in Simulations with Large Magellanic Cloud and Gaia–Sausage–Enceladus Analogs",
+      "authors": [
+        "Deveshi Buch",
+        "Ethan O. Nadler",
+        "Risa H. Wechsler"
+      ],
+      "authorCount": 4,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2024,
+      "date": "2024-08-01",
+      "url": "https://doi.org/10.3847/1538-4357/ad554c"
+    },
+    {
+      "id": "W4401191959",
+      "title": "symfind: Addressing the Fragility of Subhalo Finders and Revealing the Durability of Subhalos",
+      "authors": [
+        "Philip Mansfield",
+        "Elise Darragh-Ford",
+        "Yunchong Wang"
+      ],
+      "authorCount": 6,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2024,
+      "date": "2024-07-30",
+      "url": "https://doi.org/10.3847/1538-4357/ad4e33"
+    },
+    {
+      "id": "W4400649154",
+      "title": "Tidal evolution of cored and cuspy dark matter halos",
+      "authors": [
+        "Xiaolong Du",
+        "Andrew Benson",
+        "Zhichao Carton Zeng"
+      ],
+      "authorCount": 12,
+      "venue": "Physical Review D",
+      "type": "article",
+      "year": 2024,
+      "date": "2024-07-15",
+      "url": "https://doi.org/10.1103/physrevd.110.023019"
+    },
+    {
+      "id": "W4396881571",
+      "title": "Effect of the Large Magellanic Cloud on the kinematics of Milky Way satellites and virial mass estimate",
+      "authors": [
+        "Andrey V. Kravtsov",
+        "Sophia Winney"
+      ],
+      "authorCount": 2,
+      "venue": "The Open Journal of Astrophysics",
+      "type": "article",
+      "year": 2024,
+      "date": "2024-06-21",
+      "url": "https://doi.org/10.33232/001c.120316"
+    },
+    {
+      "id": "W7110480963",
+      "title": "Dark matter at small scales : a semianalytical approach to its behaviour",
+      "authors": [
+        "Martínez De Santos Díez, Beñat"
+      ],
+      "authorCount": 1,
+      "venue": "Communities in ADDI (University of the Basque Country)",
+      "type": "dissertation",
+      "year": 2024,
+      "date": "2024-06-20",
+      "url": "https://openalex.org/W7110480963"
+    },
+    {
+      "id": "W4396815933",
+      "title": "Stochastic star formation and the abundance of z>10 UV-bright galaxies",
+      "authors": [
+        "Andrey V. Kravtsov",
+        "Vasily A Belokurov"
+      ],
+      "authorCount": 2,
+      "venue": "arXiv",
+      "type": "preprint",
+      "year": 2024,
+      "date": "2024-05-07",
+      "url": "https://doi.org/10.48550/arxiv.2405.04578"
+    },
+    {
+      "id": "W4396882857",
+      "title": "The oldest stars with low neutron-capture element abundances and origins in ancient dwarf galaxies",
+      "authors": [
+        "Hillary Diane Andales",
+        "Ananda Santos Figueiredo",
+        "Casey Gordon Fienberg"
+      ],
+      "authorCount": 5,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2024,
+      "date": "2024-05-06",
+      "url": "https://doi.org/10.1093/mnras/stae670"
+    },
+    {
+      "id": "W4393996575",
+      "title": "The viability of low-mass subhaloes as targets for gamma-ray dark matter searches",
+      "authors": [
+        "Alejandra Aguirre-Santaella",
+        "Miguel Ángel Sánchez-Conde"
+      ],
+      "authorCount": 2,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2024,
+      "date": "2024-04-04",
+      "url": "https://doi.org/10.1093/mnras/stae940"
+    },
+    {
+      "id": "W4393004387",
+      "title": "Enrichment by extragalactic first stars in the Large Magellanic Cloud",
+      "authors": [
+        "Anirudh Chiti",
+        "Mohammad K. Mardini",
+        "Guilherme Limberg"
+      ],
+      "authorCount": 11,
+      "venue": "Nature Astronomy",
+      "type": "article",
+      "year": 2024,
+      "date": "2024-03-20",
+      "url": "https://doi.org/10.1038/s41550-024-02223-w"
+    },
+    {
+      "id": "W7152089199",
+      "title": "Empreintes cosmologiques et gravitationnelles de la forme des halos de matière noire : Analyse statistique et apprentissage automatique",
+      "authors": [
+        "Rémy Koskas"
+      ],
+      "authorCount": 1,
+      "venue": "theses.fr (ABES)",
+      "type": "dissertation",
+      "year": 2024,
+      "date": "2024-02-20",
+      "url": "https://doi.org/10.70675/024c122fz3681z4bdez9d63zf411141028f4"
+    },
+    {
+      "id": "W4389357656",
+      "title": "New dwarf galaxy candidates in the sphere of influence of the Sombrero galaxy",
+      "authors": [
+        "Ethan Crosby",
+        "Helmut Jerjen",
+        "Oliver Müller"
+      ],
+      "authorCount": 6,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2023,
+      "date": "2023-11-27",
+      "url": "https://doi.org/10.1093/mnras/stad3741"
+    },
+    {
+      "id": "W4387686928",
+      "title": "Modelling Stochastic Star Formation History of Dwarf Galaxies in GRUMPY",
+      "authors": [
+        "Yue Xiang Pan",
+        "Andrey V. Kravtsov"
+      ],
+      "authorCount": 2,
+      "venue": "arXiv",
+      "type": "preprint",
+      "year": 2023,
+      "date": "2023-10-12",
+      "url": "https://doi.org/10.48550/arxiv.2310.08636"
+    },
+    {
+      "id": "W4387158263",
+      "title": "Extending the unified subhalo model to warm dark matter",
+      "authors": [
+        "Feihong He",
+        "Jiaxin Han",
+        "Hongyu Gao"
+      ],
+      "authorCount": 4,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2023,
+      "date": "2023-09-28",
+      "url": "https://doi.org/10.1093/mnras/stad2959"
+    },
+    {
+      "id": "W4297434854",
+      "title": "Six More Ultra-faint Milky Way Companions Discovered in the DECam Local Volume Exploration Survey",
+      "authors": [
+        "William Cerny",
+        "Clara E. Martínez-Vázquez",
+        "Alex Drlica-Wagner"
+      ],
+      "authorCount": 33,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2023,
+      "date": "2023-07-28",
+      "url": "https://doi.org/10.3847/1538-4357/acdd78"
+    },
+    {
+      "id": "W4385323219",
+      "title": "Densities and mass assembly histories of the Milky Way satellites are not a challenge to ΛCDM",
+      "authors": [
+        "Andrey V. Kravtsov",
+        "Zewei Wu"
+      ],
+      "authorCount": 2,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2023,
+      "date": "2023-07-27",
+      "url": "https://doi.org/10.1093/mnras/stad2219"
+    },
+    {
+      "id": "W4382134896",
+      "title": "Searching for Dwarf Hα Emission-line Galaxies within Voids. I. Survey Methods and First Observations",
+      "authors": [
+        "Christian Draper",
+        "Joseph W. Moody",
+        "Stephen R. McNeil"
+      ],
+      "authorCount": 6,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2023,
+      "date": "2023-06-01",
+      "url": "https://doi.org/10.3847/1538-4357/acd10c"
+    },
+    {
+      "id": "W4376272336",
+      "title": "The dark side of FIRE: predicting the population of dark matter subhaloes around Milky Way-mass galaxies",
+      "authors": [
+        "Megan Barry",
+        "Andrew R. Wetzel",
+        "Sierra Chapman"
+      ],
+      "authorCount": 6,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2023,
+      "date": "2023-05-12",
+      "url": "https://doi.org/10.1093/mnras/stad1395"
+    },
+    {
+      "id": "W4323650841",
+      "title": "New dwarf galaxy candidates in the sphere of influence of the Local Volume spiral galaxy NGC2683",
+      "authors": [
+        "Ethan Crosby",
+        "Helmut Jerjen",
+        "Oliver Müller"
+      ],
+      "authorCount": 6,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2023,
+      "date": "2023-03-09",
+      "url": "https://doi.org/10.1093/mnras/stad645"
+    },
+    {
+      "id": "W4323655240",
+      "title": "Robust clustering of the local Milky Way stellar kinematic substructures with Gaia eDR3",
+      "authors": [
+        "Xiaowei Ou",
+        "Lina Necib",
+        "Anna Frebel"
+      ],
+      "authorCount": 3,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2023,
+      "date": "2023-03-09",
+      "url": "https://doi.org/10.1093/mnras/stad706"
+    },
+    {
+      "id": "W4327575201",
+      "title": "Symphony: Cosmological Zoom-in Simulation Suites over Four Decades of Host Halo Mass",
+      "authors": [
+        "Ethan O. Nadler",
+        "Philip Mansfield",
+        "Yunchong Wang"
+      ],
+      "authorCount": 12,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2023,
+      "date": "2023-03-01",
+      "url": "https://doi.org/10.3847/1538-4357/acb68c"
+    },
+    {
+      "id": "W4319439767",
+      "title": "The Influence of the Galactic Bar on the Dynamics of Globular Clusters",
+      "authors": [
+        "Roman Tkachenko",
+        "Vladimir I. Korchagin",
+        "Anna Jmailova"
+      ],
+      "authorCount": 5,
+      "venue": "Galaxies",
+      "type": "article",
+      "year": 2023,
+      "date": "2023-02-06",
+      "url": "https://doi.org/10.3390/galaxies11010026"
+    },
+    {
+      "id": "W4318943634",
+      "title": "First estimate of the local value of the baryonic streaming velocity",
+      "authors": [
+        "Betül Uysal",
+        "Tilman Hartwig"
+      ],
+      "authorCount": 2,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2023,
+      "date": "2023-02-02",
+      "url": "https://doi.org/10.1093/mnras/stad350"
+    },
+    {
+      "id": "W4319044754",
+      "title": "Spatial and orbital planes of the Milky Way satellites: unusual but consistent with ΛCDM",
+      "authors": [
+        "Khanh Pham",
+        "Andrey V. Kravtsov",
+        "Viraj Manwadkar"
+      ],
+      "authorCount": 3,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2023,
+      "date": "2023-01-31",
+      "url": "https://doi.org/10.1093/mnras/stad335"
+    },
+    {
+      "id": "W4317692877",
+      "title": "Matching the mass function of Milky Way satellites in competing dark matter models",
+      "authors": [
+        "Mark R. Lovell",
+        "Jesús Zavala"
+      ],
+      "authorCount": 2,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2023,
+      "date": "2023-01-20",
+      "url": "https://doi.org/10.1093/mnras/stad216"
+    },
+    {
+      "id": "W4281958587",
+      "title": "Origin of highly r-process-enhanced stars in a cosmological zoom-in simulation of a Milky Way-like galaxy",
+      "authors": [
+        "Yutaka Hirai",
+        "Timothy C. Beers",
+        "Masashi Chiba"
+      ],
+      "authorCount": 8,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2022,
+      "date": "2022-11-14",
+      "url": "https://doi.org/10.1093/mnras/stac2489"
+    },
+    {
+      "id": "W4304145509",
+      "title": "Comparing simulated Milky Way satellite galaxies with observations using unsupervised clustering",
+      "authors": [
+        "Li‐Hsin Chen",
+        "Tilman Hartwig",
+        "Ralf Stephan Klessen"
+      ],
+      "authorCount": 4,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2022,
+      "date": "2022-11-10",
+      "url": "https://doi.org/10.1093/mnras/stac2897"
+    },
+    {
+      "id": "W4297988471",
+      "title": "Chemical abundances of the Typhon stellar stream",
+      "authors": [
+        "Alexander P. Ji",
+        "Rohan P. Naidu",
+        "Kaley Brauer"
+      ],
+      "authorCount": 5,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2022,
+      "date": "2022-09-29",
+      "url": "https://doi.org/10.1093/mnras/stac2757"
+    },
+    {
+      "id": "W4297453848",
+      "title": "Tidal tracks and artificial disruption of cold dark matter haloes",
+      "authors": [
+        "Andrew Benson",
+        "Xiaolong Du"
+      ],
+      "authorCount": 2,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2022,
+      "date": "2022-09-28",
+      "url": "https://doi.org/10.1093/mnras/stac2750"
+    },
+    {
+      "id": "W4200630084",
+      "title": "Forward-modelling the luminosity, distance, and size distributions of the Milky Way satellites",
+      "authors": [
+        "Viraj Manwadkar",
+        "Andrey V. Kravtsov"
+      ],
+      "authorCount": 2,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2022,
+      "date": "2022-09-02",
+      "url": "https://doi.org/10.1093/mnras/stac2452"
+    },
+    {
+      "id": "W4296280810",
+      "title": "Possibilities and Limitations of Kinematically Identifying Stars from Accreted Ultra-faint Dwarf Galaxies",
+      "authors": [
+        "Kaley Brauer",
+        "Hillary Diane Andales",
+        "Alexander P. Ji"
+      ],
+      "authorCount": 7,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2022,
+      "date": "2022-09-01",
+      "url": "https://doi.org/10.3847/1538-4357/ac85b9"
+    },
+    {
+      "id": "W4282969716",
+      "title": "Public Release of A-SLOTH: Ancient Stars and Local Observables by Tracing Halos",
+      "authors": [
+        "Tilman Hartwig",
+        "Mattis Magg",
+        "Li‐Hsin Chen"
+      ],
+      "authorCount": 11,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2022,
+      "date": "2022-08-29",
+      "url": "https://doi.org/10.3847/1538-4357/ac7150"
+    },
+    {
+      "id": "W4290803794",
+      "title": "Dark sector domain walls could explain the observed planes of satellites",
+      "authors": [
+        "Aneesh P. Naik",
+        "Clare Burrage"
+      ],
+      "authorCount": 2,
+      "venue": "Journal of Cosmology and Astroparticle Physics",
+      "type": "article",
+      "year": 2022,
+      "date": "2022-08-01",
+      "url": "https://doi.org/10.1088/1475-7516/2022/08/020"
+    },
+    {
+      "id": "W4221166089",
+      "title": "Tracing stars in Milky Way satellites with a-sloth",
+      "authors": [
+        "Li‐Hsin Chen",
+        "Mattis Magg",
+        "Tilman Hartwig"
+      ],
+      "authorCount": 6,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2022,
+      "date": "2022-04-09",
+      "url": "https://doi.org/10.1093/mnras/stac933"
+    },
+    {
+      "id": "W3191918602",
+      "title": "Self-interacting dark matter in cosmology: accurate numerical implementation and observational constraints",
+      "authors": [
+        "R. Yunis",
+        "C. R. Argüelles",
+        "Claudia G. Scóccola"
+      ],
+      "authorCount": 5,
+      "venue": "Journal of Cosmology and Astroparticle Physics",
+      "type": "article",
+      "year": 2022,
+      "date": "2022-02-01",
+      "url": "https://doi.org/10.1088/1475-7516/2022/02/024"
+    },
+    {
+      "id": "W4206617607",
+      "title": "An accurate comprehensive approach to substructure: III. Masses and formation times of the host haloes",
+      "authors": [
+        "Eduard Salvador-Solé",
+        "Alberto Manrique",
+        "David Canales"
+      ],
+      "authorCount": 4,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2022,
+      "date": "2022-01-12",
+      "url": "https://doi.org/10.1093/mnras/stac067"
+    },
+    {
+      "id": "W4313342217",
+      "title": "Standard Model of Cosmology",
+      "authors": [
+        "Yann Gouttenoire"
+      ],
+      "authorCount": 1,
+      "venue": "Springer Theses",
+      "type": "book-chapter",
+      "year": 2022,
+      "date": "2022-01-01",
+      "url": "https://doi.org/10.1007/978-3-031-11862-3_3"
+    },
+    {
+      "id": "W4226302680",
+      "title": "The Role of Self Interactions in the Cosmological Evolution of Warm Dark Matter",
+      "authors": [
+        "R. Yunis",
+        "C. R. Argüelles",
+        "Diana López Nacir"
+      ],
+      "authorCount": 6,
+      "venue": "arXiv",
+      "type": "preprint",
+      "year": 2021,
+      "date": "2021-11-15",
+      "url": "https://doi.org/10.48550/arxiv.2111.07642"
+    },
+    {
+      "id": "W3085708668",
+      "title": "The baryon cycle of Seven Dwarfs with superbubble feedback",
+      "authors": [
+        "Mattia Mina",
+        "Sijing Shen",
+        "Ben Keller"
+      ],
+      "authorCount": 6,
+      "venue": "Astronomy and Astrophysics",
+      "type": "article",
+      "year": 2021,
+      "date": "2021-11-05",
+      "url": "https://doi.org/10.1051/0004-6361/202039420"
+    },
+    {
+      "id": "W3200108057",
+      "title": "An accurate comprehensive approach to substructure – II. Stripped subhaloes",
+      "authors": [
+        "Eduard Salvador-Solé",
+        "Alberto Manrique",
+        "Ignacio Botella"
+      ],
+      "authorCount": 3,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2021,
+      "date": "2021-09-16",
+      "url": "https://doi.org/10.1093/mnras/stab2668"
+    },
+    {
+      "id": "W4213220946",
+      "title": "An accurate comprehensive approach to substructure – I. Accreted subhaloes",
+      "authors": [
+        "Eduard Salvador-Solé",
+        "Alberto Manrique",
+        "Ignacio Botella"
+      ],
+      "authorCount": 3,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2021,
+      "date": "2021-09-16",
+      "url": "https://doi.org/10.1093/mnras/stab2667"
+    },
+    {
+      "id": "W3104369048",
+      "title": "Constraints on the properties of warm dark matter using the satellite galaxies of the Milky Way",
+      "authors": [
+        "Oliver Newton",
+        "Matteo Leo",
+        "Marius Cautun"
+      ],
+      "authorCount": 9,
+      "venue": "Journal of Cosmology and Astroparticle Physics",
+      "type": "article",
+      "year": 2021,
+      "date": "2021-08-01",
+      "url": "https://doi.org/10.1088/1475-7516/2021/08/062"
+    },
+    {
+      "id": "W3182677168",
+      "title": "Origin of metals in old Milky Way halo stars based on GALAH and Gaia",
+      "authors": [
+        "Miho N. Ishigaki",
+        "Tilman Hartwig",
+        "Yuta Tarumi"
+      ],
+      "authorCount": 9,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2021,
+      "date": "2021-07-13",
+      "url": "https://doi.org/10.1093/mnras/stab1982"
+    },
+    {
+      "id": "W3172718478",
+      "title": "Neutron star mergers as the astrophysical site of the r-process in the Milky Way and its satellite galaxies",
+      "authors": [
+        "Shinya Wanajo",
+        "Yutaka Hirai",
+        "Nikos Prantzos"
+      ],
+      "authorCount": 3,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2021,
+      "date": "2021-06-14",
+      "url": "https://doi.org/10.1093/mnras/stab1655"
+    },
+    {
+      "id": "W3128717683",
+      "title": "R-process-rich Stellar Streams in the Milky Way",
+      "authors": [
+        "Maude Gull",
+        "Anna Frebel",
+        "Karina Hinojosa"
+      ],
+      "authorCount": 6,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2021,
+      "date": "2021-05-01",
+      "url": "https://doi.org/10.3847/1538-4357/abea1a"
+    },
+    {
+      "id": "W7207791372",
+      "title": "非常に軽いアクシオンによるオシロン形成と21cm線を用いた観測",
+      "authors": [
+        "Eisuke Sonomoto"
+      ],
+      "authorCount": 1,
+      "venue": "Institutional Repositories DataBase (IRDB)",
+      "type": "dissertation",
+      "year": 2021,
+      "date": "2021-03-19",
+      "url": "https://doi.org/10.15083/0002006656"
+    },
+    {
+      "id": "W3135801130",
+      "title": "The tidal evolution of dark matter substructure – II. The impact of artificial disruption on subhalo mass functions and radial profiles",
+      "authors": [
+        "Sheridan B Green",
+        "Frank C. van den Bosch",
+        "Fangzhou Jiang"
+      ],
+      "authorCount": 3,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2021,
+      "date": "2021-03-10",
+      "url": "https://doi.org/10.1093/mnras/stab696"
+    },
+    {
+      "id": "W4287478824",
+      "title": "Faint galaxies and small halos : probes of galaxy formation and dark matter",
+      "authors": [
+        "Ethan O. Nadler"
+      ],
+      "authorCount": 1,
+      "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+      "type": "dissertation",
+      "year": 2021,
+      "date": "2021-01-01",
+      "url": "https://openalex.org/W4287478824"
+    },
+    {
+      "id": "W3071734514",
+      "title": "How biased are halo properties in cosmological simulations?",
+      "authors": [
+        "Philip Mansfield",
+        "Camille Avestruz"
+      ],
+      "authorCount": 2,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2020,
+      "date": "2020-11-02",
+      "url": "https://doi.org/10.1093/mnras/staa3388"
+    },
+    {
+      "id": "W3041730512",
+      "title": "Neutron Star Mergers as the Main Source of r-process: Natal Kicks and Inside-out Evolution to the Rescue",
+      "authors": [
+        "Projjwal Banerjee",
+        "Meng-Ru Wu",
+        "Zhen Yuan"
+      ],
+      "authorCount": 3,
+      "venue": "The Astrophysical Journal Letters",
+      "type": "article",
+      "year": 2020,
+      "date": "2020-10-01",
+      "url": "https://doi.org/10.3847/2041-8213/abbc0d"
+    },
+    {
+      "id": "W3014071576",
+      "title": "A new calibration method of sub-halo orbital evolution for semi-analytic models",
+      "authors": [
+        "Shengqi Yang",
+        "Xiaolong Du",
+        "Andrew Benson"
+      ],
+      "authorCount": 5,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2020,
+      "date": "2020-09-23",
+      "url": "https://doi.org/10.1093/mnras/staa2496"
+    },
+    {
+      "id": "W3040423508",
+      "title": "Illuminating dark matter halo density profiles without subhaloes",
+      "authors": [
+        "Catherine E. Fielder",
+        "Yao-Yuan Mao",
+        "Andrew R. Zentner"
+      ],
+      "authorCount": 6,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2020,
+      "date": "2020-09-19",
+      "url": "https://doi.org/10.1093/mnras/staa2851"
+    },
+    {
+      "id": "W3006386176",
+      "title": "Boltzmann hierarchies for self-interacting warm dark matter scenarios",
+      "authors": [
+        "R. Yunis",
+        "C. R. Argüelles",
+        "Diana López Nacir"
+      ],
+      "authorCount": 3,
+      "venue": "Journal of Cosmology and Astroparticle Physics",
+      "type": "article",
+      "year": 2020,
+      "date": "2020-09-18",
+      "url": "https://doi.org/10.1088/1475-7516/2020/09/041"
+    },
+    {
+      "id": "W3005066499",
+      "title": "Calibration of a star formation and feedback model for cosmological simulations with enzo",
+      "authors": [
+        "Boon Kiat Oh",
+        "Britton D. Smith",
+        "John A. Peacock"
+      ],
+      "authorCount": 4,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2020,
+      "date": "2020-08-17",
+      "url": "https://doi.org/10.1093/mnras/staa2318"
+    },
+    {
+      "id": "W3047486483",
+      "title": "Elemental Abundances in the Local Group: Tracing the Formation History of the Great Andromeda Galaxy",
+      "authors": [
+        "Ivanna Escala"
+      ],
+      "authorCount": 1,
+      "venue": "arXiv",
+      "type": "preprint",
+      "year": 2020,
+      "date": "2020-08-04",
+      "url": "https://doi.org/10.48550/arxiv.2008.01636"
+    },
+    {
+      "id": "W3017759067",
+      "title": "A dark matter profile to model diverse feedback-induced core sizes of ΛCDM haloes",
+      "authors": [
+        "Alexandres Lazar",
+        "James S. Bullock",
+        "Michael Boylan-Kolchin"
+      ],
+      "authorCount": 14,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2020,
+      "date": "2020-07-17",
+      "url": "https://doi.org/10.1093/mnras/staa2101"
+    },
+    {
+      "id": "W3039537179",
+      "title": "The formation times and building blocks of Milky Way-mass galaxies in the FIRE simulations",
+      "authors": [
+        "Isaiah B. Santistevan",
+        "Andrew R. Wetzel",
+        "Kareem El-Badry"
+      ],
+      "authorCount": 8,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2020,
+      "date": "2020-07-06",
+      "url": "https://doi.org/10.1093/mnras/staa1923"
+    },
+    {
+      "id": "W3026579549",
+      "title": "Implications of Inhomogeneous Metal Mixing for Stellar Archaeology",
+      "authors": [
+        "Yuta Tarumi",
+        "Tilman Hartwig",
+        "Mattis Magg"
+      ],
+      "authorCount": 3,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2020,
+      "date": "2020-07-01",
+      "url": "https://doi.org/10.3847/1538-4357/ab960d"
+    },
+    {
+      "id": "W3119790950",
+      "title": "Galaxy-Scale Signatures of Screened Modified Gravities",
+      "authors": [
+        "Aneesh P. Naik"
+      ],
+      "authorCount": 1,
+      "venue": "Apollo (University of Cambridge)",
+      "type": "dissertation",
+      "year": 2020,
+      "date": "2020-06-01",
+      "url": "https://doi.org/10.17863/cam.58839"
+    },
+    {
+      "id": "W2995306976",
+      "title": "The Sheet of Giants: Unusual properties of the Milky Way’s immediate neighbourhood",
+      "authors": [
+        "Maria Neuzil",
+        "Philip Mansfield",
+        "Andrey V. Kravtsov"
+      ],
+      "authorCount": 3,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2020,
+      "date": "2020-04-08",
+      "url": "https://doi.org/10.1093/mnras/staa898"
+    },
+    {
+      "id": "W3119775951",
+      "title": "Cosmology at small scales: ultra-light dark matter and baryon cycles in galaxies",
+      "authors": [
+        "Mattia Mina"
+      ],
+      "authorCount": 1,
+      "venue": "NVA (Nasjonalt vitenarkiv)",
+      "type": "dissertation",
+      "year": 2020,
+      "date": "2020-01-01",
+      "url": "https://openalex.org/W3119775951"
+    },
+    {
+      "id": "W2948241846",
+      "title": "Can tides disrupt cold dark matter subhaloes?",
+      "authors": [
+        "Raphaël Errani",
+        "Jorge Peñarrubia"
+      ],
+      "authorCount": 2,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2019,
+      "date": "2019-12-04",
+      "url": "https://doi.org/10.1093/mnras/stz3349"
+    },
+    {
+      "id": "W2973110670",
+      "title": "The highest-speed local dark matter particles come from the Large Magellanic Cloud",
+      "authors": [
+        "Gurtina Besla",
+        "Annika H. G. Peter",
+        "Nicolás Garavito-Camargo"
+      ],
+      "authorCount": 3,
+      "venue": "Journal of Cosmology and Astroparticle Physics",
+      "type": "article",
+      "year": 2019,
+      "date": "2019-11-13",
+      "url": "https://doi.org/10.1088/1475-7516/2019/11/013"
+    },
+    {
+      "id": "W2994639598",
+      "title": "Tidal evolution of dwarf spheroidal galaxies and dark matter subhalos",
+      "authors": [
+        "Raphaël Errani"
+      ],
+      "authorCount": 1,
+      "venue": "ERA",
+      "type": "dissertation",
+      "year": 2019,
+      "date": "2019-11-07",
+      "url": "https://openalex.org/W2994639598"
+    },
+    {
+      "id": "W7148804463",
+      "title": "Following the collapse and evolution of cosmological structures in simulations",
+      "authors": [
+        "Michael Bühlmann"
+      ],
+      "authorCount": 1,
+      "venue": "theses.fr (ABES)",
+      "type": "dissertation",
+      "year": 2019,
+      "date": "2019-10-11",
+      "url": "https://doi.org/10.70675/fe43da1fza3a6z4e7az879cz6a866ca5d6e8"
+    },
+    {
+      "id": "W2969848530",
+      "title": "The tidal evolution of dark matter substructure – I. subhalo density profiles",
+      "authors": [
+        "Sheridan B Green",
+        "Frank C. van den Bosch"
+      ],
+      "authorCount": 2,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2019,
+      "date": "2019-10-03",
+      "url": "https://doi.org/10.1093/mnras/stz2767"
+    },
+    {
+      "id": "W2965884489",
+      "title": "Dark Matter Haloes and Subhaloes",
+      "authors": [
+        "Jesús Zavala",
+        "Carlos Silvestre Frenk"
+      ],
+      "authorCount": 2,
+      "venue": "Galaxies",
+      "type": "article",
+      "year": 2019,
+      "date": "2019-09-25",
+      "url": "https://doi.org/10.3390/galaxies7040081"
+    },
+    {
+      "id": "W2948002548",
+      "title": "Neutron star binary orbits in their host potential: effect on early r-process enrichment",
+      "authors": [
+        "Matteo Bonetti",
+        "Albino Perego",
+        "Massimo Dotti"
+      ],
+      "authorCount": 4,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2019,
+      "date": "2019-09-13",
+      "url": "https://doi.org/10.1093/mnras/stz2554"
+    },
+    {
+      "id": "W2953653843",
+      "title": "Dark and luminous satellites of LMC-mass galaxies in the FIRE simulations",
+      "authors": [
+        "Ethan D Jahn",
+        "Laura V. Sales",
+        "Andrew R. Wetzel"
+      ],
+      "authorCount": 8,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2019,
+      "date": "2019-09-05",
+      "url": "https://doi.org/10.1093/mnras/stz2457"
+    },
+    {
+      "id": "W2965439984",
+      "title": "Boötes. IV. A new Milky Way satellite discovered in the Subaru Hyper Suprime-Cam Survey and implications for the missing satellite problem",
+      "authors": [
+        "Daisuke Homma",
+        "Masashi Chiba",
+        "Yutaka Komiyama"
+      ],
+      "authorCount": 16,
+      "venue": "Publications of the Astronomical Society of Japan",
+      "type": "article",
+      "year": 2019,
+      "date": "2019-07-27",
+      "url": "https://doi.org/10.1093/pasj/psz076"
+    },
+    {
+      "id": "W2941919037",
+      "title": "Search for γ -ray emission from dark matter particle interactions from the Andromeda and Triangulum galaxies with the Fermi Large Area Telescope",
+      "authors": [
+        "Mattia Di Mauro",
+        "Xin Hou",
+        "Christopher Eckner"
+      ],
+      "authorCount": 5,
+      "venue": "Physical Review D",
+      "type": "article",
+      "year": 2019,
+      "date": "2019-06-27",
+      "url": "https://doi.org/10.1103/physrevd.99.123027"
+    },
+    {
+      "id": "W2952261829",
+      "title": "Phat ELVIS: The inevitable effect of the Milky Way’s disc on its dark matter subhaloes",
+      "authors": [
+        "Tyler Kelley",
+        "James S. Bullock",
+        "Shea Garrison-Kimmel"
+      ],
+      "authorCount": 6,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2019,
+      "date": "2019-06-10",
+      "url": "https://doi.org/10.1093/mnras/stz1553"
+    },
+    {
+      "id": "W3025955035",
+      "title": "Kinematics of highly r-process-enhanced halo stars: Evidence for origins in now-destroyed ultra-faint dwarf galaxies",
+      "authors": [
+        "Kaley Brauer",
+        "Alexander P. Ji",
+        "Kohei Hattori"
+      ],
+      "authorCount": 5,
+      "venue": "Proceedings of the International Astronomical Union",
+      "type": "article",
+      "year": 2019,
+      "date": "2019-06-01",
+      "url": "https://doi.org/10.1017/s1743921319008755"
+    },
+    {
+      "id": "W2924187423",
+      "title": "Observational constraints on the survival of pristine stars",
+      "authors": [
+        "Mattis Magg",
+        "Ralf Stephan Klessen",
+        "Simon C. O. Glover"
+      ],
+      "authorCount": 4,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2019,
+      "date": "2019-05-02",
+      "url": "https://doi.org/10.1093/mnras/stz1210"
+    },
+    {
+      "id": "W2904585643",
+      "title": "On Neutron Star Mergers as the Source of r-process-enhanced Metal-poor Stars in the Milky Way",
+      "authors": [
+        "Mohammadtaher Safarzadeh",
+        "Richard Sarmento",
+        "Evan Scannapieco"
+      ],
+      "authorCount": 3,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2019,
+      "date": "2019-04-30",
+      "url": "https://doi.org/10.3847/1538-4357/ab1341"
+    },
+    {
+      "id": "W2889811316",
+      "title": "Modeling the Connection between Subhalos and Satellites in Milky Way–like Systems",
+      "authors": [
+        "Ethan O. Nadler",
+        "Yao-Yuan Mao",
+        "Gregory Maurice Green"
+      ],
+      "authorCount": 4,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2019,
+      "date": "2019-03-01",
+      "url": "https://doi.org/10.3847/1538-4357/ab040e"
+    },
+    {
+      "id": "W2998042766",
+      "title": "Fire From the Dark Side: Dark Matter Annihilation Feedback Across Cosmic Time",
+      "authors": [
+        "Nikolas Iwanus"
+      ],
+      "authorCount": 1,
+      "venue": "The Sydney eScholarship Repository (The University of Sydney)",
+      "type": "dissertation",
+      "year": 2019,
+      "date": "2019-02-28",
+      "url": "https://openalex.org/W2998042766"
+    },
+    {
+      "id": "W2911636593",
+      "title": "Dark matter annihilation feedback in cosmological simulations – II. The influence on gas and halo structure",
+      "authors": [
+        "Nikolas Iwanus",
+        "Pascal Jahan Elahi",
+        "Florian List"
+      ],
+      "authorCount": 4,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2019,
+      "date": "2019-02-14",
+      "url": "https://doi.org/10.1093/mnras/stz435"
+    },
+    {
+      "id": "W2890047060",
+      "title": "The Origin of r-process Enhanced Metal-poor Halo Stars In Now-destroyed Ultra-faint Dwarf Galaxies",
+      "authors": [
+        "Kaley Brauer",
+        "Alexander P. Ji",
+        "Anna Frebel"
+      ],
+      "authorCount": 6,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2019,
+      "date": "2019-02-01",
+      "url": "https://doi.org/10.3847/1538-4357/aafafb"
+    },
+    {
+      "id": "W2943563186",
+      "title": "Stellar Feedback in Giant Molecular Clouds and Dwarf Galaxies",
+      "authors": [
+        "Lilian Garratt-Smithson"
+      ],
+      "authorCount": 1,
+      "venue": "Figshare",
+      "type": "dissertation",
+      "year": 2019,
+      "date": "2019-01-25",
+      "url": "https://openalex.org/W2943563186"
+    },
+    {
+      "id": "W2970377249",
+      "title": "On Separating the Wheat from the Chaff: Surplus Structure and Artifacts in Scientific Theories",
+      "authors": [
+        "Marie Gueguen"
+      ],
+      "authorCount": 1,
+      "venue": "Scholarship@Western (Western University)",
+      "type": "dissertation",
+      "year": 2019,
+      "date": "2019-01-01",
+      "url": "https://openalex.org/W2970377249"
+    },
+    {
+      "id": "W2981318472",
+      "title": "Phat ELVIS: The Inevitable Effect of the Milky Way's Disk",
+      "authors": [
+        "Tyler Kelley"
+      ],
+      "authorCount": 1,
+      "venue": "eScholarship (California Digital Library)",
+      "type": "dissertation",
+      "year": 2019,
+      "date": "2019-01-01",
+      "url": "https://openalex.org/W2981318472"
+    },
+    {
+      "id": "W2991556446",
+      "title": "How dark is dark matter? : robust limits on dark matter-radiation interactions from cosmological observations",
+      "authors": [
+        "Julia Stadler"
+      ],
+      "authorCount": 1,
+      "venue": "Durham e-Theses (Durham University)",
+      "type": "dissertation",
+      "year": 2019,
+      "date": "2019-01-01",
+      "url": "https://openalex.org/W2991556446"
+    },
+    {
+      "id": "W2770031644",
+      "title": "Missing Satellites Problem: Completeness Corrections to the Number of Satellite Galaxies in the Milky Way are Consistent with Cold Dark Matter Predictions",
+      "authors": [
+        "Stacy Y. Kim",
+        "Annika H. G. Peter",
+        "Jonathan R. Hargis"
+      ],
+      "authorCount": 3,
+      "venue": "Physical Review Letters",
+      "type": "article",
+      "year": 2018,
+      "date": "2018-11-21",
+      "url": "https://doi.org/10.1103/physrevlett.121.211302"
+    },
+    {
+      "id": "W2896282244",
+      "title": "Fingerprint of the first stars: multi-enriched extremely metal-poor stars in the TOPoS survey",
+      "authors": [
+        "Tilman Hartwig",
+        "Miho N. Ishigaki",
+        "Ralf Stephan Klessen"
+      ],
+      "authorCount": 4,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2018,
+      "date": "2018-10-15",
+      "url": "https://doi.org/10.1093/mnras/sty2783"
+    },
+    {
+      "id": "W2884263710",
+      "title": "ΛCDM predictions for the satellite population of M33",
+      "authors": [
+        "Ekta Patel",
+        "Jeffrey L. Carlin",
+        "Erik J. Tollerud"
+      ],
+      "authorCount": 5,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2018,
+      "date": "2018-07-23",
+      "url": "https://doi.org/10.1093/mnras/sty1946"
+    },
+    {
+      "id": "W2795612940",
+      "title": "Search for dark matter gamma-ray emission from the Andromeda Galaxy with the High-Altitude Water Cherenkov Observatory",
+      "authors": [
+        "Andrea Albert",
+        "Ruben Jose Alfaro",
+        "Carlos Alvarez"
+      ],
+      "authorCount": 100,
+      "venue": "Journal of Cosmology and Astroparticle Physics",
+      "type": "article",
+      "year": 2018,
+      "date": "2018-06-29",
+      "url": "https://doi.org/10.1088/1475-7516/2018/06/043"
+    },
+    {
+      "id": "W2792518726",
+      "title": "A fresh look into the interacting dark matter scenario",
+      "authors": [
+        "Miguel Escudero",
+        "Laura Lopez-Honorez",
+        "Olga Mena"
+      ],
+      "authorCount": 5,
+      "venue": "Journal of Cosmology and Astroparticle Physics",
+      "type": "article",
+      "year": 2018,
+      "date": "2018-06-05",
+      "url": "https://doi.org/10.1088/1475-7516/2018/06/007"
+    },
+    {
+      "id": "W2784285627",
+      "title": "Descendants of the first stars: the distinct chemical signature of second-generation stars",
+      "authors": [
+        "Tilman Hartwig",
+        "Naoki Yoshida",
+        "Mattis Magg"
+      ],
+      "authorCount": 12,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2018,
+      "date": "2018-05-07",
+      "url": "https://doi.org/10.1093/mnras/sty1176"
+    },
+    {
+      "id": "W2804703132",
+      "title": "Cosmological dynamics and structure formation",
+      "authors": [
+        "Mateja Gosenca"
+      ],
+      "authorCount": 1,
+      "venue": "Sussex Research Online (University of Sussex)",
+      "type": "dissertation",
+      "year": 2018,
+      "date": "2018-04-11",
+      "url": "https://openalex.org/W2804703132"
+    },
+    {
+      "id": "W2774598041",
+      "title": "Selecting ultra-faint dwarf candidate progenitors in cosmological N-body simulations at high redshifts",
+      "authors": [
+        "Mohammadtaher Safarzadeh",
+        "Alexander P. Ji",
+        "Gregory A. Dooley"
+      ],
+      "authorCount": 7,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2018,
+      "date": "2018-03-06",
+      "url": "https://doi.org/10.1093/mnras/sty595"
+    },
+    {
+      "id": "W2616323325",
+      "title": "The galaxy clustering crisis in abundance matching",
+      "authors": [
+        "Duncan Campbell",
+        "Frank C. van den Bosch",
+        "Nikhil Padmanabhan"
+      ],
+      "authorCount": 8,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2018,
+      "date": "2018-02-24",
+      "url": "https://doi.org/10.1093/mnras/sty495"
+    },
+    {
+      "id": "W2768534604",
+      "title": "Extragalactic diffuse γ-rays from dark matter annihilation: revised prediction and full modelling uncertainties",
+      "authors": [
+        "M. Hütten",
+        "Céline Combet",
+        "David Alain Maurin"
+      ],
+      "authorCount": 3,
+      "venue": "Journal of Cosmology and Astroparticle Physics",
+      "type": "article",
+      "year": 2018,
+      "date": "2018-02-06",
+      "url": "https://doi.org/10.1088/1475-7516/2018/02/005"
+    },
+    {
+      "id": "W2782994775",
+      "title": "Dark matter substructure in numerical simulations: a tale of discreteness noise, runaway instabilities, and artificial disruption",
+      "authors": [
+        "Frank C. van den Bosch",
+        "Go Ogiya"
+      ],
+      "authorCount": 2,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2018,
+      "date": "2018-01-10",
+      "url": "https://doi.org/10.1093/mnras/sty084"
+    },
+    {
+      "id": "W3133983387",
+      "title": "The Neutral Hydrogen Content of Satellite Galaxies in the Local Volume",
+      "authors": [
+        "Ananthan Karunakaran"
+      ],
+      "authorCount": 1,
+      "venue": "QSpace (Queen's University Library)",
+      "type": "dissertation",
+      "year": 2017,
+      "date": "2017-11-20",
+      "url": "https://doi.org/10.83197/7067"
+    },
+    {
+      "id": "W2770289384",
+      "title": "Disruption of dark matter substructure: fact or fiction?",
+      "authors": [
+        "Frank C. van den Bosch",
+        "Go Ogiya",
+        "Oliver Hahn"
+      ],
+      "authorCount": 4,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2017,
+      "date": "2017-11-17",
+      "url": "https://doi.org/10.1093/mnras/stx2956"
+    },
+    {
+      "id": "W2962752711",
+      "title": "There is No Missing Satellites Problem",
+      "authors": [
+        "Stacy Y. Kim",
+        "Annika H. G. Peter",
+        "Jonathan R. Hargis"
+      ],
+      "authorCount": 3,
+      "venue": "arXiv",
+      "type": "preprint",
+      "year": 2017,
+      "date": "2017-11-16",
+      "url": "https://doi.org/10.48550/arxiv.1711.06267"
+    },
+    {
+      "id": "W2546625522",
+      "title": "Tracing the first stars and galaxies of the Milky Way",
+      "authors": [
+        "Brendan F. Griffen",
+        "Gregory A. Dooley",
+        "Alexander P. Ji"
+      ],
+      "authorCount": 6,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2017,
+      "date": "2017-10-25",
+      "url": "https://doi.org/10.1093/mnras/stx2749"
+    },
+    {
+      "id": "W2631506389",
+      "title": "Predicting the locations of possible long-lived low-mass first stars: importance of satellite dwarf galaxies",
+      "authors": [
+        "Mattis Magg",
+        "Tilman Hartwig",
+        "Bhaskar Agarwal"
+      ],
+      "authorCount": 7,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2017,
+      "date": "2017-10-24",
+      "url": "https://doi.org/10.1093/mnras/stx2729"
+    },
+    {
+      "id": "W2626523583",
+      "title": "The Radial Distribution of Mono-metallicity Populations in the Galactic Disk as Evidence for Two-phase Disk Formation",
+      "authors": [
+        "Rosa Domínguez-Tenreiro",
+        "Aura Obreja",
+        "Chris B. Brook"
+      ],
+      "authorCount": 5,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2017,
+      "date": "2017-08-31",
+      "url": "https://doi.org/10.3847/1538-4357/aa77af"
+    },
+    {
+      "id": "W2601316834",
+      "title": "The predicted luminous satellite populations around SMC- and LMC-mass galaxies – a missing satellite problem around the LMC?",
+      "authors": [
+        "Gregory A. Dooley",
+        "Annika H. G. Peter",
+        "Jeffrey L. Carlin"
+      ],
+      "authorCount": 6,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2017,
+      "date": "2017-08-05",
+      "url": "https://doi.org/10.1093/mnras/stx2001"
+    },
+    {
+      "id": "W2528129257",
+      "title": "An observer's guide to the (Local Group) dwarf galaxies: predictions for their own dwarf satellite populations",
+      "authors": [
+        "Gregory A. Dooley",
+        "Annika H. G. Peter",
+        "Tianyi Yang"
+      ],
+      "authorCount": 6,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2017,
+      "date": "2017-08-02",
+      "url": "https://doi.org/10.1093/mnras/stx1900"
+    },
+    {
+      "id": "W2735226754",
+      "title": "Searches for new Milky Way satellites from the first two years of data of the Subaru/Hyper Suprime-Cam survey: Discovery of Cetus III",
+      "authors": [
+        "Daisuke Homma",
+        "Masashi Chiba",
+        "Sakurako Okamoto"
+      ],
+      "authorCount": 15,
+      "venue": "Publications of the Astronomical Society of Japan",
+      "type": "article",
+      "year": 2017,
+      "date": "2017-07-13",
+      "url": "https://doi.org/10.1093/pasj/psx050"
+    },
+    {
+      "id": "W2573445935",
+      "title": "Not so lumpy after all: modelling the depletion of dark matter subhaloes by Milky Way-like galaxies",
+      "authors": [
+        "Shea Garrison-Kimmel",
+        "Andrew R. Wetzel",
+        "James S. Bullock"
+      ],
+      "authorCount": 11,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2017,
+      "date": "2017-07-08",
+      "url": "https://doi.org/10.1093/mnras/stx1710"
+    },
+    {
+      "id": "W2733274817",
+      "title": "Simulating neutron star mergers as r-process sources in ultrafaint dwarf galaxies",
+      "authors": [
+        "Mohammadtaher Safarzadeh",
+        "Evan Scannapieco"
+      ],
+      "authorCount": 2,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2017,
+      "date": "2017-07-08",
+      "url": "https://doi.org/10.1093/mnras/stx1706"
+    },
+    {
+      "id": "W3005079263",
+      "title": "Small-Scale Challenges to the Λ CDM Paradigm",
+      "authors": [
+        "James S. Bullock",
+        "Michael Boylan-Kolchin"
+      ],
+      "authorCount": 2,
+      "venue": "Annual Review of Astronomy and Astrophysics",
+      "type": "review",
+      "year": 2017,
+      "date": "2017-06-28",
+      "url": "https://doi.org/10.1146/annurev-astro-091916-055313"
+    },
+    {
+      "id": "W2606845884",
+      "title": "The history of the dark and luminous side of Milky Way-like progenitors",
+      "authors": [
+        "Luca Graziani",
+        "Matteo de Bennassuti",
+        "Raffaella Schneider"
+      ],
+      "authorCount": 5,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2017,
+      "date": "2017-04-12",
+      "url": "https://doi.org/10.1093/mnras/stx900"
+    },
+    {
+      "id": "W2528919551",
+      "title": "JINA-NuGrid Galactic Chemical Evolution Pipeline",
+      "authors": [
+        "Benoît Côté",
+        "Christian Ritter",
+        "Falk Herwig"
+      ],
+      "authorCount": 8,
+      "venue": "Symposium on Nuclei in the Cosmos (NIC)",
+      "type": "conference-paper",
+      "year": 2017,
+      "date": "2017-02-27",
+      "url": "https://doi.org/10.7566/jpscp.14.020203"
+    },
+    {
+      "id": "W2531492754",
+      "title": "Advanced LIGO Constraints on Neutron Star Mergers and r-process Sites",
+      "authors": [
+        "Benoît Côté",
+        "Krzysztof Belczyński",
+        "Chris L. Fryer"
+      ],
+      "authorCount": 7,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2017,
+      "date": "2017-02-20",
+      "url": "https://doi.org/10.3847/1538-4357/aa5c8d"
+    },
+    {
+      "id": "W2345263333",
+      "title": "The Impact of Modeling Assumptions in Galactic Chemical Evolution Models",
+      "authors": [
+        "Benoît Côté",
+        "Brian W. O’Shea",
+        "Christian Ritter"
+      ],
+      "authorCount": 5,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2017,
+      "date": "2017-01-23",
+      "url": "https://doi.org/10.3847/1538-4357/835/2/128"
+    },
+    {
+      "id": "W2566887004",
+      "title": "Early chemo-dynamical evolution of dwarf galaxies deduced from enrichment ofr-process elements",
+      "authors": [
+        "Yutaka Hirai",
+        "Yuhri Ishimaru",
+        "Takayuki R. Saitoh"
+      ],
+      "authorCount": 6,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2016,
+      "date": "2016-12-23",
+      "url": "https://doi.org/10.1093/mnras/stw3342"
+    },
+    {
+      "id": "W2476819508",
+      "title": "ALMA SPECTROSCOPIC SURVEY IN THE HUBBLE ULTRA DEEP FIELD: CO LUMINOSITY FUNCTIONS AND THE EVOLUTION OF THE COSMIC DENSITY OF MOLECULAR GAS",
+      "authors": [
+        "Roberto Decarli",
+        "Fabian Walter",
+        "Manuel Aravena"
+      ],
+      "authorCount": 40,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2016,
+      "date": "2016-12-08",
+      "url": "https://doi.org/10.3847/1538-4357/833/1/69"
+    },
+    {
+      "id": "W2463194930",
+      "title": "A new statistical model for Population III supernova rates: discriminating between ΛCDM and WDM cosmologies",
+      "authors": [
+        "Mattis Magg",
+        "Tilman Hartwig",
+        "Simon C. O. Glover"
+      ],
+      "authorCount": 5,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2016,
+      "date": "2016-07-30",
+      "url": "https://doi.org/10.1093/mnras/stw1882"
+    },
+    {
+      "id": "W2498163427",
+      "title": "The potential role of NGC 205 in generating Andromeda's vast thin corotating plane of satellite galaxies",
+      "authors": [
+        "Garry W. Angus",
+        "Paul Coppin",
+        "Gianfranco Gentile"
+      ],
+      "authorCount": 4,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2016,
+      "date": "2016-07-30",
+      "url": "https://doi.org/10.1093/mnras/stw1822"
+    },
+    {
+      "id": "W2398732896",
+      "title": "CHEMICAL TAGGING IN THE SDSS-III/APOGEE SURVEY: NEW IDENTIFICATIONS OF HALO STARS WITH GLOBULAR CLUSTER ORIGINS",
+      "authors": [
+        "Sarah L. Martell",
+        "Matthew D. Shetrone",
+        "Sara Lucatello"
+      ],
+      "authorCount": 9,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2016,
+      "date": "2016-07-10",
+      "url": "https://doi.org/10.3847/0004-637x/825/2/146"
+    },
+    {
+      "id": "W2313485937",
+      "title": "Enhanced tidal stripping of satellites in the galactic halo from dark matter self-interactions",
+      "authors": [
+        "Gregory A. Dooley",
+        "Annika H. G. Peter",
+        "Mark Vogelsberger"
+      ],
+      "authorCount": 5,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2016,
+      "date": "2016-06-09",
+      "url": "https://doi.org/10.1093/mnras/stw1309"
+    },
+    {
+      "id": "W2256344593",
+      "title": "THE EATING HABITS OF MILKY WAY-MASS HALOS: DESTROYED DWARF SATELLITES AND THE METALLICITY DISTRIBUTION OF ACCRETED STARS",
+      "authors": [
+        "Alis J. Deason",
+        "Yao-Yuan Mao",
+        "Risa H. Wechsler"
+      ],
+      "authorCount": 3,
+      "venue": "The Astrophysical Journal",
+      "type": "article",
+      "year": 2016,
+      "date": "2016-04-01",
+      "url": "https://doi.org/10.3847/0004-637x/821/1/5"
+    },
+    {
+      "id": "W2221051491",
+      "title": "Properties of resonantly produced sterile neutrino dark matter subhaloes",
+      "authors": [
+        "Shunsaku Horiuchi",
+        "Brandon Bozek",
+        "Kevork N. Abazajian"
+      ],
+      "authorCount": 7,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "type": "article",
+      "year": 2016,
+      "date": "2016-01-15",
+      "url": "https://doi.org/10.1093/mnras/stv2922"
+    },
+    {
+      "id": "W7140254302",
+      "title": "Annual Report 2015",
+      "authors": [],
+      "authorCount": 0,
+      "venue": "MPG.PuRe (Max Planck Society)",
+      "type": "report",
+      "year": 2016,
+      "date": "2016-01-01",
+      "url": "https://openalex.org/W7140254302"
+    }
+  ]
+}

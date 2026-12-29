@@ -1,0 +1,67 @@
+---
+title: Data Access
+icon: Download
+description: Where the data lives, how it is organised and how to download it.
+---
+
+{/* Not published. The Google Cloud bucket no longer exists. To restore, move this file to content/docs/usage/access.mdx and list it in meta.json. */}
+
+## Google Cloud Platform
+
+Storing the quantity of data produced by the Caterpillar pipeline is not without its headaches. Whilst the core data is stored on MIT computing infrastructure, the high value assets have been made available on Google Cloud infrastructure which allows for robust access for the lowest overhead. The only requirement is that in order for you to access all of the Caterpillar data, is that you install Google's Cloud Storage command line tools ([gsutil](https://cloud.google.com/storage/docs/gsutil)).
+
+Please [install gsutil](https://cloud.google.com/storage/docs/gsutil_install) for your system.
+
+Once installed, to list what is available in our bucket, you simply type:
+
+```bash
+gsutil ls -l gs://caterpillarproject/halos/
+```
+
+For more information on basic `gsutil` usage, please see [Google's quickstart documentation](https://cloud.google.com/storage/docs/quickstart-gsutil). A key function we've made to make this easier is as follows:
+
+```python
+import subprocess
+def download_caterpillar(output_dir="./",lxs=[14],snapshots=[319],want_halos=True,want_particles=False):
+    cmd_list = []
+    for lx in lxs:
+        for snapshot in snapshots:
+            if want_halos:
+                stdout = subprocess.check_output("gsutil ls -d gs://caterpillarproject/halos/H*/H*LX%s*/halos_bound/halos_%s/" % (lx,snapshot),shell=True).decode("utf-8")
+                cmd_list.extend(["gsutil cp -r %s %s/%s" % (stouti,output_dir,"/".join(stouti.split("/")[3:])) for stouti in stdout.split()])
+            if want_particles:
+                stdout = subprocess.check_output("gsutil ls -d gs://caterpillarproject/halos/H*/H*LX%s*/outputs/snapdir_%s/" % (lx,snapshot),shell=True).decode("utf-8")
+                cmd_list.extend(["gsutil cp -r %s %s/%s" % (stouti,output_dir,"/".join(stouti.split("/")[3:])) for stouti in stdout.split()])
+    for cmdi in cmd_list:
+        subprocess.call([cmdi],shell=True)
+```
+
+See the redshift-snapshot key below to work out which snapshots you actually need. For example, to obtain the halos for snapshot 319 (z = 0), you simply type in your `ipython` console and the download should begin.
+
+```python
+download_caterpillar(output_dir="./",lxs=[14],snapshots=[319],want_halos=True,want_particles=False)
+```
+
+Please talk to one of the team at [Caterpillar's Slack channel](https://caterpillarproject.slack.com/) should you have any problems.
+
+## Obtaining Rockstar Halos
+
+Once you have `gsutil` installed, to obtain all the Caterpillar `ROCKSTAR` catalogues (and retain the directory structure), simply use:
+
+```bash
+gsutil cp -r gs://caterpillarproject/halos/H*/H*/halos_bound/ ./
+```
+
+Alternatively, if you would like a specific Caterpillar halo's catalogues, use the function:
+
+```python
+download_caterpillar(output_dir="./",lxs=[14],snapshots=[319],want_halos=True,want_particles=False)
+```
+
+## Snapshot Particle Data (z = 0)
+
+Using `gsutil`, again you can obtain a certain halo's Gadget HDF5 snapshot (z = 0) via;
+
+```python
+download_caterpillar(output_dir="./",lxs=[14],snapshots=[319],want_halos=False,want_particles=True)
+```

@@ -1,3 +1,24 @@
-Home of the Caterpillar Project.
+# caterpillarproject.org
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/8673b942-55d5-40b3-aa78-98bda48f4ff3/deploy-status)](https://app.netlify.com/sites/youthful-colden-407966/deploys)
+Website and documentation for the Caterpillar Project, built with [Next.js](https://nextjs.org) and [Fumadocs](https://fumadocs.dev).
+
+```bash
+pnpm install
+pnpm dev          # http://localhost:3000
+pnpm build
+pnpm lint
+pnpm types:check
+pnpm check:links  # needs the site running, see scripts/check-links.mjs
+```
+
+| Path | Contents |
+| --- | --- |
+| `content/docs/` | Documentation pages (MDX) |
+| `app/(home)/page.tsx` | Homepage |
+| `lib/people.ts` | Team list |
+| `lib/shared.ts` | Site name, paper and Slack links |
+| `content/citations.json` | Papers citing the flagship paper, rewritten every Monday by `.github/workflows/citations.yml` |
+| `next.config.mjs` | Redirects from the old site and docs.caterpillarproject.org |
+| `public/files/` | Expansion factor lists linked from the docs |
+
+The previous Hugo site is in the git history before this version.
