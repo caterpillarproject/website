@@ -1,6 +1,8 @@
 import { isTopic, limits, positions, topics } from '@/lib/contact';
 
-const from = 'Caterpillar Project <contact@caterpillarproject.org>';
+const from = 'Caterpillar Project website <website@caterpillarproject.org>';
+// The project's Resend inbox. CONTACT_TO_EMAIL replaces it: one address, or several with commas.
+const inbox = 'contact@caterpillarproject.org';
 const failure = 'Your message could not be sent. Please try again later, or use Slack.';
 
 // Slows down repeat senders. Each server instance keeps its own count.
@@ -62,13 +64,12 @@ export async function POST(request: Request) {
     return reply(400, 'Please fill in the message.');
 
   const key = process.env.RESEND_API_KEY;
-  // One address, or several separated by commas.
-  const to = (process.env.CONTACT_TO_EMAIL ?? '')
+  const to = (process.env.CONTACT_TO_EMAIL || inbox)
     .split(',')
     .map((address) => address.trim())
     .filter(Boolean);
   if (!key || !to.length) {
-    console.error('Contact form: RESEND_API_KEY or CONTACT_TO_EMAIL is not set');
+    console.error('Contact form: RESEND_API_KEY is not set, or CONTACT_TO_EMAIL is invalid');
     return reply(500, failure);
   }
 

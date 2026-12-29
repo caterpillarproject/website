@@ -17,7 +17,7 @@ export default async function ContactPage({ searchParams }: PageProps<'/contact'
       <div className="method-title">
         <h1>Contact us</h1>
         <p>
-          Your message goes to the project lead by email. Choosing a subject adds a short outline
+          Your message goes to the project&apos;s inbox. Choosing a subject adds a short outline
           of what we need to know. For quick questions, use <a href={slackUrl}>Slack</a>.
         </p>
       </div>
