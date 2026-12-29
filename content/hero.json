@@ -1,0 +1,1 @@
+{"halo": 1, "moments": 8, "unit": 0.001, "scaleFactors": [0.0156, 0.0949, 0.2043, 0.3288, 0.4643, 0.6086, 0.8388, 1.0], "webVolume": 13335.287109375, "haloVolume": 37.610530853271484, "parts": [{"file": "part-1.bin", "web": 48000, "halo": 14000}, {"file": "part-2.bin", "web": 72000, "halo": 22000}]}

@@ -12,7 +12,7 @@ export const BOX = 100;
 const POINT_VERTEX = `
 attribute vec3 before; attribute vec3 next; attribute vec3 after; attribute vec3 grid;
 attribute float heat; attribute float nextHeat; attribute float kind;
-uniform float t, amp, size, pixels, strength; uniform vec3 groups;
+uniform float t, amp, size, pixels, strength, haze; uniform vec3 groups;
 varying vec3 tint;
 vec3 cosmic(float h) {
   vec3 c = mix(vec3(0.03, 0.12, 0.30), vec3(0.10, 0.42, 0.85), smoothstep(0.0, 0.35, h));
@@ -35,7 +35,8 @@ void main() {
   // points smaller than a pixel get dimmer instead
   float dim = min(1.0, (across * across) / (drawn * drawn));
   gl_PointSize = drawn;
-  tint = colour * shown * strength * (0.25 + 1.5 * h * h) * max(dim, 0.12) * smoothstep(0.0, 0.02 * pixels / 1000.0, -eye.z);
+  tint = colour * shown * strength * (0.25 + 1.5 * h * h) * max(dim, 0.12) *
+    (1.0 - haze * smoothstep(8.0, 40.0, across * 1000.0 / pixels)) * smoothstep(0.0, 0.02 * pixels / 1000.0, -eye.z);
 }`;
 const POINT_FRAGMENT = `
 varying vec3 tint;
@@ -125,6 +126,8 @@ export class Cloud {
         size: { value: size },
         pixels: { value: 1000 },
         strength: { value: 0 },
+        // how far to fade particles that drift right past the camera
+        haze: { value: 0 },
         groups: { value: new THREE.Vector3(1, 1, 1) },
       },
     });

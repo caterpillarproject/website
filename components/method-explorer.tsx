@@ -15,27 +15,29 @@ import { halos as published } from '@/lib/halos';
 import { loadHalos, loadRuns, loadTrace, loadVolume } from '@/lib/method-data';
 import { type ShapeKey, type Vec, enclose, geometry, shapes } from '@/lib/regions';
 import { type CloudData, type Frame, type Look, MethodScene } from './method-scene';
+import type { MethodMaths } from './method-text';
+import { Typeset } from './typeset';
 
 const HUBBLE = 0.6711;
 const steps = [
   { key: 'start', title: 'Initial conditions', seconds: 9 },
   { key: 'run', title: 'Parent simulation', seconds: 10 },
-  { key: 'find', title: 'Find halos', seconds: 7 },
+  { key: 'find', title: 'Host selection', seconds: 7 },
   { key: 'trace', title: 'Lagrangian volume', seconds: 9 },
-  { key: 'refine', title: 'Refine', seconds: 9 },
-  { key: 'rerun', title: 'Run again', seconds: 12 },
+  { key: 'refine', title: 'Mass refinement', seconds: 9 },
+  { key: 'rerun', title: 'Zoom-in run', seconds: 12 },
   { key: 'clean', title: 'Contamination', seconds: 9 },
 ] as const;
-type Step = (typeof steps)[number]['key'];
+export type Step = (typeof steps)[number]['key'];
 
-const parameters: [ReactNode, string, string][] = [
-  [<>Ω<sub>m</sub></>, '0.3175', 'Matter'],
-  [<>Ω<sub>Λ</sub></>, '0.6825', 'Dark energy'],
-  [<>Ω<sub>b</sub></>, '0.049', 'Ordinary matter'],
-  [<i key="h">h</i>, '0.6711', 'Expansion rate'],
-  [<>σ<sub>8</sub></>, '0.8344', 'Clumpiness'],
-  [<><i>n</i><sub>s</sub></>, '0.9624', 'Tilt of the ripples'],
-];
+const parameters = [
+  ['omegaM', '0.3175'],
+  ['omegaL', '0.6825'],
+  ['omegaB', '0.049'],
+  ['h', '0.6711'],
+  ['sigma8', '0.8344'],
+  ['ns', '0.9624'],
+] as const;
 
 const levels = ['Parent', '8×', '64×', '512×'];
 const clamp = (v: number) => Math.max(0, Math.min(1, v));
@@ -54,11 +56,11 @@ const redshift = (a: number) => {
   return z < 0.05 ? '0' : z < 10 ? z.toFixed(1) : z.toFixed(0);
 };
 
-function Facts({ items }: { items: [string, ReactNode][] }) {
+function Facts({ items }: { items: [ReactNode, ReactNode][] }) {
   return (
     <dl className="facts">
-      {items.map(([name, value]) => (
-        <div key={name}>
+      {items.map(([name, value], i) => (
+        <div key={i}>
           <dt>{name}</dt>
           <dd>{value}</dd>
         </div>
@@ -94,7 +96,14 @@ function Choice<T extends string | number>({
   );
 }
 
-export function MethodExplorer() {
+export function MethodExplorer({
+  text,
+  maths,
+}: {
+  /** Description of each step, typeset on the server. */
+  text: Record<Step | 'extra' | 'accept', ReactNode>;
+  maths: MethodMaths;
+}) {
   const canvas = useRef<HTMLCanvasElement>(null);
   const tags = useRef<(HTMLButtonElement | null)[]>([]);
   const scene = useRef<MethodScene | null>(null);
@@ -377,102 +386,57 @@ export function MethodExplorer() {
   );
   const detail = (
     <Choice
-      label="Detail"
+      label="Mass resolution relative to the parent"
       options={levels.map((label, value) => ({ value, label }))}
       value={level}
       onChange={setLevel}
     />
   );
-  const mass = 7.8e9 / 8 ** shownLevel;
+  const count = <>Particles in the region</>;
+
+  const typeset = (name: keyof MethodMaths) => <Typeset html={maths[name]} />;
 
   const panels: Record<Step, ReactNode> = {
     start: (
       <>
-        <p>
-          Six measured numbers describe the universe. They set how strong the first ripples in
-          matter were at every size. The particles start on a plain grid, and the ripples nudge each
-          one out of place.
-        </p>
-        <dl className="facts">
-          {parameters.map(([symbol, value, name]) => (
-            <div key={name}>
-              <dt>
-                {symbol} {name}
-              </dt>
-              <dd>{value}</dd>
-            </div>
-          ))}
-        </dl>
-        <p>The nudges are drawn 14 times larger than they are.</p>
+        {text.start}
+        <Facts items={parameters.map(([name, value]) => [typeset(name), value])} />
       </>
     ),
     run: (
       <>
-        <p>
-          Then gravity takes over. Slightly crowded places pull in more matter, and over 13.8 billion
-          years the ripples become a web of filaments and halos.
-        </p>
+        {text.run}
         <Facts
           items={[
-            ['Width of the box', '149 Mpc'],
-            [
-              'Particles',
-              <>
-                1,024<sup>3</sup>
-              </>,
-            ],
-            [
-              'Mass of each',
-              <>
-                1.22 × 10<sup>8</sup> M<sub>☉</sub>
-              </>,
-            ],
-            ['Starts at', 'Redshift 127'],
+            ['Box side', typeset('side')],
+            ['Particles', typeset('parentCount')],
+            ['Particle mass', typeset('parentMass')],
+            ['Softening', typeset('parentSoftening')],
+            ['Starting redshift', typeset('start')],
           ]}
         />
       </>
     ),
     find: (
       <>
-        <p>
-          A halo finder picks out every clump. Each ring is a halo from the project&apos;s own list of
-          Milky Way-sized candidates, heaviest first. The pink rings are the first 24 chosen to be
-          simulated again.
-        </p>
-        <p>Pick one to follow from here.</p>
+        {text.find}
         {picker}
         <Facts
           items={[
-            [
-              `Mass of Cat-${halo.id}`,
-              <>
-                {paper.mass.toFixed(2)} × 10<sup>12</sup> M<sub>☉</sub>
-              </>,
-            ],
-            ['Radius', `${Math.round(paper.radius)} kpc`],
-            [
-              'Half its mass by',
-              <>
-                <i>z</i> = {paper.halfMass.toFixed(2)}
-              </>,
-            ],
+            [typeset('mvir'), typeset(`mvir${followed as 0 | 1 | 2}`)],
+            [typeset('rvir'), `${Math.round(paper.radius)} kpc`],
+            [typeset('zform'), paper.halfMass.toFixed(2)],
           ]}
         />
       </>
     ),
     trace: (
       <>
-        <p>
-          Every particle near Cat-{halo.id} today is followed back to the start. The patch they came
-          from is the Lagrangian volume. It is wrapped in a simple shape, so the same patch can be
-          filled with finer particles.
-        </p>
+        {text.trace}
         {picker}
         <div className="shape-head">
-          <span>Shape</span>
-          <span>
-            Volume (Mpc<sup>3</sup>)
-          </span>
+          <span>Enclosing geometry</span>
+          <span>{typeset('volume')}</span>
         </div>
         <ul className="shapes">
           {fits?.shapes.map((item) => (
@@ -499,13 +463,9 @@ export function MethodExplorer() {
     ),
     refine: (
       <>
-        <p>
-          Inside the shape, each particle is split into eight lighter ones, again and again, and
-          finer ripples are added. Outside, particles stay heavy: they only need to pull on the halo
-          from a distance.
-        </p>
+        {text.refine}
         <Choice
-          label="Detail"
+          label="Mass resolution relative to the parent"
           options={levels.map((label, value) => ({ value, label }))}
           value={splitting}
           onChange={(value) => {
@@ -515,59 +475,51 @@ export function MethodExplorer() {
         />
         <Facts
           items={[
-            ['Particles in the region', halo.fine[shownLevel].toLocaleString('en')],
-            [
-              'Mass of each',
-              <>
-                {mass >= 1e9 ? `${(mass / 1e9).toFixed(1)} billion` : `${Math.round(mass / 1e6)} million`}{' '}
-                M<sub>☉</sub>
-              </>,
-            ],
+            [count, halo.fine[shownLevel].toLocaleString('en')],
+            ['Particle mass', typeset(`mass${shownLevel as 0 | 1 | 2 | 3}`)],
           ]}
         />
-        <p>
-          The project went much further. At LX14, each parent particle became 4,096, weighing 30,000
-          Suns apiece.
-        </p>
+        {text.extra}
       </>
     ),
     rerun: (
       <>
-        <p>
-          The same patch runs forward again. The same halo forms, but with more particles, smaller
-          clumps appear inside it: the homes of dwarf galaxies.
-        </p>
+        {text.rerun}
         {detail}
         <Facts
           items={[
-            ['Particles in the region', halo.fine[level].toLocaleString('en')],
-            ['Halo radius', `${Math.round(paper.radius)} kpc`],
+            [count, halo.fine[level].toLocaleString('en')],
+            ['Particle mass', typeset(`mass${level as 0 | 1 | 2 | 3}`)],
+            [typeset('rvir'), `${Math.round(paper.radius)} kpc`],
           ]}
         />
         {halo.id === 1 && (
           <figure>
             <Image
               src="/img/docs/Cat1_LX14.jpg"
-              alt="Dark matter in Cat-1 at the project's LX14 resolution, with many small clumps"
+              alt="Projected dark matter density of Cat-1 at LX14, with abundant substructure"
               width={387}
               height={400}
               unoptimized
             />
-            <figcaption>Cat-1 in the project&apos;s own LX14 run.</figcaption>
+            <figcaption>Projected density of Cat-1 in the project&apos;s LX14 run.</figcaption>
           </figure>
         )}
       </>
     ),
     clean: (
       <>
-        <p>
-          Heavy particles from outside (blue) can drift in as the halo grows. If they reach it, they
-          disturb it. The green sphere shows how much space stayed clear in this run:{' '}
-          {halo.clear.toFixed(1)} Mpc.
-        </p>
+        {text.clean}
         {picker}
-        <h3>Clear space in the project&apos;s runs of Cat-{halo.id}</h3>
+        <h3>
+          {typeset('rres')} for Cat-{halo.id}
+        </h3>
         <ol className="clear">
+          <li>
+            <span>Here</span>
+            <i style={{ width: `${(halo.clear / 2.6) * 100}%` }} />
+            <span>{halo.clear.toFixed(2)} Mpc</span>
+          </li>
           {halo.contamination.map((value, i) => (
             <li key={i}>
               <span>LX{i + 11}</span>
@@ -576,10 +528,7 @@ export function MethodExplorer() {
             </li>
           ))}
         </ol>
-        <p>
-          The halo reaches {(paper.radius / 1000).toFixed(2)} Mpc. The team aimed for about 1 Mpc of
-          clear space.
-        </p>
+        {text.accept}
       </>
     ),
   };
@@ -622,11 +571,11 @@ export function MethodExplorer() {
         />
         {step === 'start' && ready && (
           <ul className="chips" aria-hidden="true">
-            {parameters.map(([symbol, value], i) => {
+            {parameters.map(([name, value], i) => {
               const fly = during(progress, 0.08 + i * 0.045, 0.28 + i * 0.045);
               return (
-                <li key={value} style={{ '--fly': fly, '--row': i } as CSSProperties}>
-                  {symbol} <b>{value}</b>
+                <li key={name} style={{ '--fly': fly, '--row': i } as CSSProperties}>
+                  {typeset(name)} <b>{value}</b>
                 </li>
               );
             })}
