@@ -11,7 +11,7 @@ async function read(path: string) {
 }
 
 /** How crowded each particle's neighbourhood is, from 0 to 1 on a log scale. */
-function crowding(p: Float32Array, cell: number, each: number, low: number, high: number) {
+export function crowding(p: Float32Array, cell: number, each: number, low: number, high: number) {
   const slots = 1 << 18;
   const counts = new Uint16Array(slots);
   const slot = (i: number) => {

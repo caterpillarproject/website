@@ -3,15 +3,20 @@
 import Image from 'next/image';
 import { useState } from 'react';
 import { halos, type Halo } from '@/lib/halos';
+import { Typeset } from './typeset';
 
 const orders: { label: string; compare: (a: Halo, b: Halo) => number }[] = [
   { label: 'Name', compare: (a, b) => a.id - b.id },
   { label: 'Mass', compare: (a, b) => b.mass - a.mass },
-  { label: 'Age', compare: (a, b) => b.halfMass - a.halfMass },
+  { label: 'Formation redshift', compare: (a, b) => b.halfMass - a.halfMass },
 ];
 
 /** All 24 published halos beside the parent volume. Choosing a halo marks where it came from. */
-export function HaloAtlas() {
+export function HaloAtlas({
+  maths,
+}: {
+  maths: Record<'mvir' | 'rvir' | 'zform' | 'unit', string>;
+}) {
   const [selected, setSelected] = useState(halos[0]);
   const [order, setOrder] = useState(orders[0]);
 
@@ -36,19 +41,25 @@ export function HaloAtlas() {
             <dd>Cat-{selected.id}</dd>
           </div>
           <div>
-            <dt>Virial mass</dt>
+            <dt>
+              <Typeset html={maths.mvir} />
+            </dt>
             <dd>
-              {selected.mass.toFixed(2)} × 10<sup>12</sup> M<sub>☉</sub>
+              {selected.mass.toFixed(2)} <Typeset html={maths.unit} />
             </dd>
           </div>
           <div>
-            <dt>Virial radius</dt>
+            <dt>
+              <Typeset html={maths.rvir} />
+            </dt>
             <dd>{Math.round(selected.radius)} kpc</dd>
           </div>
           <div>
-            <dt>Half its mass by</dt>
+            <dt>
+              <Typeset html={maths.zform} />
+            </dt>
             <dd>
-              <i>z</i> = {selected.halfMass.toFixed(2)}
+              {selected.halfMass.toFixed(2)}
             </dd>
           </div>
         </dl>

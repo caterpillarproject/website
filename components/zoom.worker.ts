@@ -2,7 +2,7 @@
 // Without a region it runs the parent: BASE x BASE particles. With one, it starts from the
 // same random field, splits the particles inside the region twice (and once in a border
 // around it), adds the smaller ripples they can carry, and runs again.
-// Same method as universe.worker.ts: Zel'dovich start, particle mesh, Einstein-de Sitter.
+// Method: Zel'dovich start, particle mesh, Einstein-de Sitter.
 import { fft1d, random } from './fft';
 import { A0, BASE, type Job, type Region, STEPS, inRegion } from './zoom';
 

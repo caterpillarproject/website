@@ -4,16 +4,20 @@ import Link from 'next/link';
 import { CopyButton } from '@/components/copy-button';
 import { HaloAtlas } from '@/components/halo-atlas';
 import { Walkthrough } from '@/components/walkthrough';
-import { Universe } from '@/components/universe';
+import { Hero } from '@/components/hero';
+import { HaloResults } from '@/components/halo-results';
+import { resultMaths, resultText } from '@/components/results-maths';
+import { walkthroughText } from '@/components/walkthrough-text';
 import citations from '@/content/citations.json';
 import { people } from '@/lib/people';
 import { paperUrl, slackUrl } from '@/lib/shared';
+import { Tex, tex } from '@/lib/tex';
 
 const levels = [
-  { lx: 11, particles: '2,048³', mass: '15 million' },
-  { lx: 12, particles: '4,096³', mass: '1.9 million' },
-  { lx: 13, particles: '8,192³', mass: '240,000' },
-  { lx: 14, particles: '16,384³', mass: '30,000' },
+  { lx: 11, particles: '2,048³', mass: String.raw`1.53\times10^{7}` },
+  { lx: 12, particles: '4,096³', mass: String.raw`1.91\times10^{6}` },
+  { lx: 13, particles: '8,192³', mass: String.raw`2.39\times10^{5}` },
+  { lx: 14, particles: '16,384³', mass: String.raw`2.99\times10^{4}` },
 ];
 
 const guides = [
@@ -56,28 +60,26 @@ const busiest = Math.max(...byYear.map(([, count]) => count));
 export default function HomePage() {
   return (
     <>
-      <section className="hero">
+      <Hero>
         <h1>The Caterpillar Project</h1>
-        <div>
-          <p className="lead">
-            A suite of high-resolution simulations of 35 Milky Way-sized dark matter halos, made to
-            understand how galaxies like ours were assembled.
-          </p>
-          <div className="actions">
-            <Link href="/docs" className="button">
-              Documentation
-            </Link>
-            <a href={paperUrl}>Griffen et al. (2016)</a>
-          </div>
+        <p className="lead">
+          High-resolution zoom-in simulations of 35 Milky Way-mass dark matter halos, for studying the
+          assembly of the Galaxy and its satellites in <Tex>{String.raw`\Lambda{\rm CDM}`}</Tex>.
+        </p>
+        <div className="actions">
+          <Link href="/docs" className="button">
+            Documentation
+          </Link>
+          <Link href="/method">Method</Link>
+          <Link href="/results">Results</Link>
+          <a href={paperUrl}>Griffen et al. (2016)</a>
         </div>
-      </section>
-
-      <figure className="wide">
-        <Universe />
+      </Hero>
+      <figure className="hero-note">
         <figcaption>
-          <b>Figure 1.</b> Structure forming under gravity. This is a small two-dimensional
-          simulation running live in your browser. The Caterpillar runs are three-dimensional and
-          far larger.
+          <b>Figure 1.</b> Assembly of a Milky Way-mass halo in its large-scale environment. This is
+          a low-resolution simulation made for this page, with the same large-scale phases as the
+          project&apos;s parent volume. Drag to rotate.
         </figcaption>
       </figure>
 
@@ -85,18 +87,20 @@ export default function HomePage() {
         <header>
           <h2>The halos</h2>
           <p>
-            Each halo was found in a parent volume 100 Mpc/<i>h</i> across, then simulated again at
-            much higher resolution. They are similar in mass to the Milky Way&apos;s, but no two
-            have the same history.
+            Hosts were selected by mass and isolation from a parent volume of side{' '}
+            <Tex>{String.raw`100\,h^{-1}\,{\rm Mpc}`}</Tex>, then re-simulated individually. With only
+            a weak constraint on recent major mergers, the sample spans a wide range of assembly
+            histories.
           </p>
         </header>
         <figure>
-          <HaloAtlas />
+          <HaloAtlas maths={{ mvir: tex(String.raw`M_{\rm vir}`), rvir: tex(String.raw`R_{\rm vir}`), zform: tex(String.raw`z_{\rm form}`), unit: tex(String.raw`\times10^{12}\,{\rm M}_\odot`) }} />
           <figcaption>
             <b>Figure 2.</b> The first 24 Caterpillar halos at <i>z</i> = 0, with their positions in
-            the parent volume. Circles show the virial radius. Values are for the highest-resolution
-            runs in <a href={paperUrl}>Griffen et al. (2016)</a>. Age orders halos by when they
-            reached half their present mass, oldest first.
+            the parent volume. Circles mark <Tex>{String.raw`R_{\rm vir}`}</Tex>. Values are for the
+            LX14 runs in <a href={paperUrl}>Griffen et al. (2016)</a>. The formation redshift{' '}
+            <Tex>{String.raw`z_{\rm form}`}</Tex> is that at which the main progenitor had half its
+            present mass.
           </figcaption>
         </figure>
       </section>
@@ -105,18 +109,19 @@ export default function HomePage() {
         <header>
           <h2>How the simulations were made</h2>
           <p>
-            Simulating a whole volume at high resolution would cost far too much. The team ran it
-            once at low resolution, then again for each chosen halo, adding detail only where that
-            halo formed. Follow the steps with a small working version.{' '}
-            <Link href="/method">Explore the real parent volume in 3D</Link>
+            Each host was re-simulated with the zoom-in technique: its Lagrangian volume is sampled at
+            high mass resolution, while the rest of the box is kept at lower resolution to preserve
+            the large-scale tidal field.{' '}
+            <Link href="/method">Explore the method in 3D</Link>
           </p>
         </header>
         <figure>
-          <Walkthrough />
+          <Walkthrough text={walkthroughText} />
           <figcaption>
-            <b>Figure 3.</b> The zoom-in method in miniature, computed live in your browser. It has
-            two dimensions, far fewer particles and simpler physics, and starts at redshift 24.
-            Figures quoted in the text are from <a href={paperUrl}>Griffen et al. (2016)</a>.
+            <b>Figure 3.</b> A two-dimensional particle-mesh illustration of the zoom-in technique,
+            computed in the browser from <Tex>z=24</Tex>. It is schematic: particle numbers and
+            force resolution are far below those of the project. Values in the text are from{' '}
+            <a href={paperUrl}>Griffen et al. (2016)</a>.
           </figcaption>
         </figure>
       </section>
@@ -125,9 +130,11 @@ export default function HomePage() {
         <header>
           <h2>Resolution</h2>
           <p>
-            Every halo was run at several resolutions, each with eight times more particles than the
-            last. The main halo stays the same while its smaller companions, the likely homes of
-            dwarf galaxies, come into view.{' '}
+            Each host was run at successive refinement levels, each increasing the mass resolution by
+            a factor of 8. Density profiles are converged to{' '}
+            <Tex>{String.raw`\sim0.2\%`}</Tex> of <Tex>{String.raw`R_{\rm vir}`}</Tex>, and subhalo
+            velocity functions to{' '}
+            <Tex>{String.raw`V_{\rm max}\sim4\ {\rm km\,s^{-1}}`}</Tex> at LX14.{' '}
             <Link href="/docs/technical/zooming-in">More on the zoom-in runs</Link>
           </p>
         </header>
@@ -137,30 +144,48 @@ export default function HomePage() {
               <li key={lx}>
                 <Image
                   src={`/img/docs/Cat1_LX${lx}.jpg`}
-                  alt={`Dark matter around halo Cat-1 at ${particles} effective particles`}
+                  alt={`Projected dark matter density of Cat-1 at an effective resolution of ${particles}`}
                   width={387}
                   height={400}
                   unoptimized
                 />
-                <b>{particles}</b>
+                <b>
+                  LX{lx}: <Tex>{`${2 ** lx}^3`}</Tex>
+                </b>
                 <span>
-                  {mass} M<sub>☉</sub> per particle
+                  <Tex>{String.raw`m_{\rm p} = ${mass}\,{\rm M}_\odot`}</Tex>
                 </span>
               </li>
             ))}
           </ol>
           <figcaption>
-            <b>Figure 4.</b> Halo Cat-1 at four effective resolutions, LX11 to LX14.
+            <b>Figure 4.</b> Projected dark matter density of Cat-1 at <Tex>z=0</Tex> for effective
+            resolutions LX11 to LX14.
           </figcaption>
         </figure>
+      </section>
+
+      <section id="results">
+        <header>
+          <h2>Structure and substructure</h2>
+          <p>
+            The hosts follow the concentration–mass relation of the parent volume, and their subhalo
+            mass functions scale as{' '}
+            <Tex>{String.raw`{\rm d}N/{\rm d}M \propto M^{-1.88\pm0.10}`}</Tex>. Point at a halo to mark
+            it in both figures.{' '}
+            <Link href="/results">See all the interactive figures</Link>
+          </p>
+        </header>
+        <HaloResults show={['cm', 'shmf']} from={5} text={resultText} maths={resultMaths} />
       </section>
 
       <section>
         <header>
           <h2>Evolution</h2>
           <p>
-            Each run has 320 snapshots, which makes it possible to follow a halo and its satellites
-            through time in fine detail.
+            Each run has 320 snapshots, spaced by <Tex>{String.raw`\sim5\,{\rm Myr}`}</Tex> to{' '}
+            <Tex>z=6</Tex> and by <Tex>{String.raw`\sim50\,{\rm Myr}`}</Tex> from then to{' '}
+            <Tex>z=0</Tex>, enough to follow the orbits and disruption of low-mass satellites.
           </p>
         </header>
         <figure>
@@ -171,7 +196,7 @@ export default function HomePage() {
             allow="encrypted-media; picture-in-picture; fullscreen"
           />
           <figcaption>
-            <b>Figure 5.</b> A Milky Way-sized halo assembling, from the Caterpillar simulations.
+            <b>Figure 7.</b> Assembly of a Milky Way-mass halo in the Caterpillar simulations.
           </figcaption>
         </figure>
       </section>
@@ -213,7 +238,7 @@ export default function HomePage() {
             ))}
           </ol>
           <figcaption>
-            <b>Figure 6.</b> Papers citing Caterpillar each year, from OpenAlex. Updated weekly.
+            <b>Figure 8.</b> Papers citing Caterpillar each year, from OpenAlex. Updated weekly.
           </figcaption>
         </figure>
       </section>

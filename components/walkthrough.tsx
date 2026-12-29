@@ -20,83 +20,14 @@ import {
 const SIZE = 640;
 const BOX = { x: 0.5, y: 0.5, width: 1 };
 
-const stages: { title: string; text: ReactNode }[] = [
-  {
-    title: 'Start with the early universe',
-    text: (
-      <>
-        <p>
-          The young universe was almost perfectly smooth. The parent simulation began with 1,024
-          <sup>3</sup> particles in a box 100 Mpc/<i>h</i> wide, at redshift 127. A code called
-          MUSIC nudged each one slightly, following the ripples expected from the Planck
-          satellite&apos;s measurements.
-        </p>
-        <p>The ripples are shown here with their contrast greatly exaggerated.</p>
-      </>
-    ),
-  },
-  {
-    title: 'Let gravity work',
-    text: (
-      <p>
-        Denser patches pull in their surroundings, and a web of filaments and halos grows. Each
-        parent particle weighed about 120 million Suns, so a halo like the Milky Way&apos;s held
-        roughly 10,000. That is enough to find it, but too few to see its small companions.
-      </p>
-    ),
-  },
-  {
-    title: 'Choose a halo',
-    text: (
-      <>
-        <p>
-          The parent held 6,564 halos of 0.7 to 3 trillion Suns. Those near a galaxy cluster or a
-          partner of comparable size were set aside, leaving 2,122 candidates.
-        </p>
-        <p>Pink circles pass a similar test here. Choose one to simulate again.</p>
-      </>
-    ),
-  },
-  {
-    title: 'Trace it back',
-    text: (
-      <p>
-        Every particle within four or five radii of the halo is followed back to the start. The
-        patch they came from is often ragged, so the team compared 11 ways of enclosing it, in 264
-        test runs. Most halos used a slightly enlarged ellipsoid, as drawn here.
-      </p>
-    ),
-  },
-  {
-    title: 'Add detail where it matters',
-    text: (
-      <p>
-        That patch is refilled with lighter particles, carrying finer ripples the parent could not
-        hold. The rest of the box stays coarse, but still supplies the right gravity. At the highest
-        resolution, 4,096 particles replaced each original one. Here it is 16.
-      </p>
-    ),
-  },
-  {
-    title: 'Run it again',
-    text: (
-      <p>
-        The same halo forms in the same place, now with far more structure. At full resolution each
-        halo took 150,000 to 300,000 processor hours on the Stampede supercomputer. Switch between
-        the two runs to compare them.
-      </p>
-    ),
-  },
-  {
-    title: 'Find and link the halos',
-    text: (
-      <p>
-        Each run saved 320 snapshots. An improved version of ROCKSTAR found the halos in every one,
-        around 20,000 smaller ones inside each main halo, and Consistent-Trees linked them into
-        family histories. A much simpler finder draws the circles here.
-      </p>
-    ),
-  },
+const stages = [
+  'Initial conditions',
+  'Parent simulation',
+  'Host selection',
+  'Lagrangian volume',
+  'Mass refinement',
+  'Zoom-in re-simulation',
+  'Halo finding and merger trees',
 ];
 const [RIPPLES, PARENT, CHOOSE, TRACE, REFINE, RERUN, LINK] = stages.keys();
 
@@ -188,7 +119,8 @@ function drawRipples(context: CanvasRenderingContext2D, field: Float32Array) {
   context.putImageData(image, 0, 0);
 }
 
-export function Walkthrough() {
+/** `text` holds the description of each step, typeset on the server. */
+export function Walkthrough({ text }: { text: ReactNode[] }) {
   const figure = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const view = useRef<View>(BOX);
@@ -415,7 +347,7 @@ export function Walkthrough() {
             width={SIZE}
             height={SIZE}
             role="img"
-            aria-label={`Step ${stage + 1}: ${stages[stage].title}`}
+            aria-label={`Step ${stage + 1}: ${stages[stage]}`}
             className={stage === CHOOSE ? 'pick' : undefined}
             onClick={(event) => {
               if (stage !== CHOOSE || !current?.choices.length) return;
@@ -435,8 +367,8 @@ export function Walkthrough() {
           {busy && (
             <span className="walk-busy" role="status">
               {parentReady >= STEPS && stage > CHOOSE
-                ? `Running the zoom: ${Math.round((Math.max(0, zoomReady) / STEPS) * 100)}%`
-                : 'Running the parent'}
+                ? `Running the zoom-in: ${Math.round((Math.max(0, zoomReady) / STEPS) * 100)}%`
+                : 'Running the parent volume'}
             </span>
           )}
         </div>
@@ -468,7 +400,7 @@ export function Walkthrough() {
                 setParentJob({ seed: Math.floor(Math.random() * 1e9), region: null });
               }}
             >
-              Try different ripples
+              New random phases
             </button>
           )}
           {stage === CHOOSE && current && (
@@ -487,7 +419,8 @@ export function Walkthrough() {
           )}
           {stage === REFINE && halo && (
             <span>
-              {count.toLocaleString('en')} particles became {(count * 16).toLocaleString('en')}
+              {count.toLocaleString('en')} parent particles resampled with{' '}
+              {(count * 16).toLocaleString('en')}
             </span>
           )}
           {stage === RERUN && (
@@ -496,7 +429,7 @@ export function Walkthrough() {
                 Parent
               </button>
               <button type="button" aria-pressed={fine} onClick={() => setFine(true)}>
-                Zoom
+                Zoom-in
               </button>
             </span>
           )}
@@ -505,7 +438,7 @@ export function Walkthrough() {
 
       <div>
         <ol className="walk-steps">
-          {stages.map(({ title, text }, index) => (
+          {stages.map((title, index) => (
             <li key={title}>
               <button type="button" aria-expanded={index === stage} onClick={() => go(index)}>
                 <span>{index + 1}</span>
@@ -513,11 +446,11 @@ export function Walkthrough() {
               </button>
               {index === stage && (
                 <div>
-                  {text}
+                  {text[index]}
                   {index === RERUN && closest && (
                     <p>
-                      In this run, no coarse particle came within {closest} radii of the halo.
-                      Keeping them away was a central goal of the real project.
+                      In this run the nearest low-resolution particle lies {closest} halo radii from
+                      the host.
                     </p>
                   )}
                 </div>
