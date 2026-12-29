@@ -212,6 +212,18 @@ html > body[data-scroll-locked] {
   .explorer-bar li button[aria-current] { color: #fff; border-color: var(--halo); }
   .method-notes { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 12px 40px; }
   .method-notes p { max-width: 68ch; }
+  .method-title + .contact-page { --gutter: max(20px, calc((100vw - 1400px) / 2)); padding-top: 8px; }
+  .method-title a { color: var(--halo); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: #ee94ba66; }
+  .contact-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 24px; max-width: 760px; }
+  .contact-form label { display: grid; gap: 6px; align-content: start; font-size: 14px; color: var(--quiet); }
+  .contact-form .wide { grid-column: 1 / -1; }
+  .contact-form :is(input, select, textarea) { width: 100%; min-height: 44px; padding: 9px 12px; border: 1px solid #3a5a7a; border-radius: 6px; background: var(--raised); color: #fff; font-size: 16px; line-height: 1.5; }
+  .contact-form textarea { resize: vertical; }
+  .contact-form :is(input, select, textarea):focus-visible { outline: 2px solid var(--halo); outline-offset: 2px; }
+  .contact-form div { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; }
+  .contact-form button:disabled { opacity: 0.6; cursor: default; }
+  .contact-form .trap { position: absolute; left: -9999px; }
+  .contact-sent { font-family: var(--serif); font-size: 20px; color: #fff; }
   .method-notes p + p { margin-top: 12px; }
   .explorer + .method-notes { border-top: 0; }
 
@@ -315,6 +327,7 @@ html > body[data-scroll-locked] {
     .chart { gap: 4px; }
   }
   @media (max-width: 560px) {
+    .contact-form { grid-template-columns: minmax(0, 1fr); }
     .guides, .people { grid-template-columns: minmax(0, 1fr); }
     .chart { font-size: 11px; }
     .chart li { font-size: 11px; }
