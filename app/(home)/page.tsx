@@ -246,7 +246,6 @@ export default function HomePage() {
       <section id="people">
         <header>
           <h2>People</h2>
-          <p>Affiliations are as listed in 2019.</p>
         </header>
         <ul className="people">
           {people.map((person) => (

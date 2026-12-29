@@ -1,6 +1,6 @@
 export interface Person {
   name: string;
-  /** Affiliation as listed on the previous site, last updated in 2019. */
+  /** Affiliation, last updated in December 2026. */
   role: string;
   image: string;
   url?: string;
@@ -8,12 +8,12 @@ export interface Person {
 
 export const people: Person[] = [
   { name: 'Anna Frebel', role: 'PI, MIT', image: 'annafrebel.jpg', url: 'http://www.annafrebel.com' },
-  { name: "Brian O'Shea", role: 'PI, MSU', image: 'brianoshea.png', url: 'https://cmse.msu.edu/directory/faculty/brian-o-shea/' },
+  { name: "Brian O'Shea", role: 'PI, MSU', image: 'brianoshea.png', url: 'https://web.pa.msu.edu/people/osheabr/' },
   { name: 'Brendan Griffen', role: 'Project Lead (fmr. MIT)', image: 'brendangriffen.png', url: 'https://www.brendangriffen.com' },
-  { name: 'Alex Ji', role: 'Carnegie Observatory', image: 'alexji.jpg', url: 'http://www.alexji.com/' },
-  { name: 'Greg Dooley', role: 'Graduated (fmr. MIT)', image: 'gregdooley.png' },
-  { name: 'Facundo Gómez', role: 'University of La Serena', image: 'facundogomez.jpg' },
+  { name: 'Alex Ji', role: 'University of Chicago', image: 'alexji.jpg', url: 'https://alexji.com/' },
+  { name: 'Greg Dooley', role: 'fmr. MIT', image: 'gregdooley.png' },
+  { name: 'Facundo Gómez', role: 'University of La Serena', image: 'facundogomez.jpg', url: 'https://cata.cl/en/integrante/facundo-ariel-gomez/' },
   { name: 'Mark Vogelsberger', role: 'MIT', image: 'markvogelsberger.png', url: 'https://web.mit.edu/physics/people/faculty/vogelsberger_mark.html' },
-  { name: 'Kaley Brauer', role: 'MIT', image: 'kaleybrauer.png', url: 'https://www.mit.edu/~kbrauer/' },
-  { name: 'Benoit Côté', role: 'MSU', image: 'benoitcote.jpg', url: 'https://astro.natsci.msu.edu/people/benoit-cote/' },
+  { name: 'Kaley Brauer', role: 'fmr. MIT', image: 'kaleybrauer.png', url: 'https://www.kaleybrauer.com/' },
+  { name: 'Benoit Côté', role: 'Argonne National Laboratory', image: 'benoitcote.jpg', url: 'https://www.alcf.anl.gov/about/people/benoit-cote' },
 ];
