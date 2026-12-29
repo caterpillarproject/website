@@ -266,7 +266,7 @@ export default function HomePage() {
           <h2>Contact</h2>
           <p>
             <a href={slackUrl}>Slack</a> is the quickest way to reach the team. You can also{' '}
-            <Link href="/docs/usage/help-and-support">email the project lead</Link>.
+            <Link href="/contact">write to the project lead</Link>.
           </p>
         </div>
         <div>

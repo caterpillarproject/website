@@ -13,7 +13,7 @@ export function baseOptions(): BaseLayoutProps {
       { text: 'Results', icon: <ChartSpline />, url: '/results' },
       { text: 'Citations', icon: <Quote />, url: '/citations' },
       { text: 'People', icon: <Users />, url: '/#people' },
-      { text: 'Contact', icon: <Mail />, url: '/#contact' },
+      { text: 'Contact', icon: <Mail />, url: '/contact' },
     ],
     githubUrl: `https://github.com/${gitConfig.user}`,
   };
