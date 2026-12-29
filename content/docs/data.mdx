@@ -1,0 +1,159 @@
+---
+title: Available Data
+icon: Database
+description: Particle data, halo catalogues and merger trees produced by the project.
+---
+
+<Callout type="info" title="Data by request">
+
+Caterpillar data is available by request. Please contact [Alexander Ji](http://www.alexji.com/) and say which halos, resolution levels and snapshots you need.
+
+</Callout>
+
+## Particle Data
+
+The core N-body code used to run Caterpillar was a combination of `P-Gadget3` and `Gadget-4`.  The output of the simulation runs is the typical Gadget HDF5 output and should be compatible with all other downstream post-processing tools available in the community. These outputs are available at all 320 snapshots of the simulation from z = 127 to z = 0 with &lt; 50 Myr resolution from z = 6 to z = 0.
+
+For details, please see either our [flagship paper](https://doi.org/10.3847/0004-637X/818/1/10) or our [technical pages](/docs/technical/basic-approach).
+
+## Halo Catalogues
+
+<Tabs items={["Rockstar", "SUBFIND"]}>
+<Tab value="Rockstar">
+
+We used a modified version of `ROCKSTAR` that includes full iterative unbinding, but the outputs are consistent with the nominal outputs from standard `ROCKSTAR` catalogues. Please see the documentation at the [Rockstar repository](https://bitbucket.org/gfcstanford/rockstar/src/master/README.md) for details (See [Section 4. Outputs](https://bitbucket.org/gfcstanford/rockstar/src/master/README.md#markdown-header-output)). There are however a few important caveats relating to our outputs which differ from the nominal outputs.
+
+For example, `mgrav`, `mvir` and `npart` × particle mass are not the same quantity. See [Halo Identification](/docs/technical/halo-identification) for which to use.
+
+</Tab>
+
+<Tab value="SUBFIND">
+
+These are also available by request.
+
+</Tab>
+</Tabs>
+
+## Merger Trees
+
+The chosen merger tree system used is [consistent-trees](https://bitbucket.org/pbehroozi/consistent-trees/src/master/). Please see the `consistent-trees` [README](https://bitbucket.org/pbehroozi/consistent-trees/src/master/README.md) for direct information pertaining to its running and output. The columns are listed under [Merger Trees](/docs/technical/merger-trees).
+
+## Conventions & Structures
+
+A halo suite is identified by its ID. For example, `H1387186`. These IDs are the Rockstar IDs from the parent simulation.
+
+### Halo Key
+
+To link actual Caterpillar numbers (from papers), use the following reference:
+
+| Name  | PID     | Name   | PID     | Name   | PID     | Name   | PID     |
+| ----- | ------- | ------ | ------- | ------ | ------- | ------ | ------- |
+| Cat-1 | 1631506 | Cat-7  | 94687   | Cat-13 | 1725272 | Cat-19 | 94638   |
+| Cat-2 | 264569  | Cat-8  | 1130025 | Cat-14 | 1195448 | Cat-20 | 95289   |
+| Cat-3 | 1725139 | Cat-9  | 1387186 | Cat-15 | 1292085 | Cat-21 | 1232164 |
+| Cat-4 | 447649  | Cat-10 | 581180  | Cat-16 | 796175  | Cat-22 | 1422331 |
+| Cat-5 | 5320    | Cat-11 | 1725372 | Cat-17 | 388476  | Cat-23 | 196589  |
+| Cat-6 | 581141  | Cat-12 | 1354437 | Cat-18 | 1079897 | Cat-24 | 1268839 |
+
+Use the following legend to determine the parameters of the run:
+
+```
+H1387186_EB_Z127_P7_LN7_LX12_O4_NV4
+  H1387186    # halo rockstar id from parent simulation
+  EB          # initial conditions type, 'B' for box" etc.
+  Z127        # starting redshift (z = 127)
+  P7          # padding parameters (2^7)^3
+  LN7         # level_min used in MUSIC (2^7)^3
+  LX12        # level_max used in MUSIC (2^12)^3
+  O4          # overlap parameter (2^4)^3
+  NV4         # number of times the virial radius enclosed defining lagrangian volume
+```
+
+e.g. all the available assets for a single halo at the highest resolution would be as follows:
+
+```
+halos/H1387186/H1387186_EB_Z127_P7_LN7_LX14_O4_NV4/
+```
+
+All halos were run at LX11, LX12, LX13 and LX14 resolutions with one done at LX15 to z = 1. For more details on these parameters, see the [contamination study](/docs/technical/zooming-in#contamination-study).
+
+### Folder Structure
+
+A given directory may have the following components:
+
+```
+H1387186_EB_Z127_P7_LN7_LX14_O4_NV4
+ -> halos_bound/  # rockstar and merger tree catalogues
+  -> halos_0/     # each folder contains the catalogue for each snapshot
+  -> halos_1/
+  ...
+  -> halos_319/
+  -> outputs/
+  -> trees/
+    -> forests.list
+    -> locations.dat
+    -> tree_0_0_0.dat
+    -> tree_0_0_1.dat
+    ...
+    -> tree_1_1_1.dat
+    -> tree.bin
+    -> treeindex.csv
+ -> outputs/      # gadget raw snapshot output (particle data)
+  -> snapdir_000/ # each folder contains the particle data for each snapshot
+  -> snapdir_001/
+  ...
+  -> snapdir_319/
+  -> groups_319/  # the subfind catalogues are also stored (mostly for the last snapshot)
+  -> hsmldir_319/ # the smoothing lengths for the corresponding particle data
+ -> analysis/     # post-processed output files (halo profiles, mass functions, minihalos etc.)
+```
+
+As you can see above, in this directory, you'll find both **halo catalogues** (e.g. out.list files),
+
+```
+halos_bound/halos_[snapshot]/ # rockstar out.list files
+```
+
+and **particle snapshots** (e.g. HDF5 files).
+
+```
+outputs/snapdir_[snapshot]/ # Gadget HDF5 files
+```
+
+### Snapshot-Redshift Key
+
+Lastly, we have a key to **link redshift and snapshot** (for those available):
+
+| Snapshot | Approximate Redshift |
+| :------: | :------------------: |
+|    319   |         0.000        |
+|    232   |         0.501        |
+|    189   |         0.996        |
+|    145   |         2.011        |
+|    124   |         2.975        |
+|    111   |         3.959        |
+|    102   |         4.984        |
+|    95    |         6.002        |
+|    81    |         7.006        |
+|    70    |         8.023        |
+|    62    |         8.941        |
+|    54    |        10.066        |
+|    43    |        12.108        |
+|    32    |        15.073        |
+|    21    |        19.771        |
+
+With the data on disk, the `haloutils` Python module can look this up for you: `htils.get_z_snap(hpath, snap)` returns the redshift of a snapshot.
+
+The full expansion factor list can be found at the following two links:
+
+* [Expansion factor list, LX14](/files/ExpansionList.txt)
+
+* [Expansion factor list, below LX14 (256 snapshot runs)](/files/ExpansionList_256.txt)
+
+<Callout type="warn">
+
+The LX14 list has 318 rows, but the LX14 runs have 320 snapshots. It matches the key above up to snapshot 81 and drifts after that, so use the key for later snapshots.
+
+</Callout>
+
+Gentle reminder that the expansion factor, a = 1/(1+redshift), the index of the expansion factor in the above files is the snapshot number (it is 0 indexed, e.g. the first row in the expansion list file is the the expansion factor of snapshot\_000, so for snapshot 0, the redshift is... 1/0.021276596 - 1 \~46).

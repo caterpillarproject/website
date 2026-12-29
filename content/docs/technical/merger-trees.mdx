@@ -1,0 +1,57 @@
+---
+title: Merger Trees
+icon: GitMerge
+description: How halos are linked through time, and what each tree column means.
+---
+
+The halos from `ROCKSTAR` are connected through time using `consistent-trees`. See the [code paper](https://arxiv.org/abs/1110.4370) and the [consistent-trees repository](https://bitbucket.org/pbehroozi/consistent-trees) for how it works.
+
+To load trees in Python, see [Analyzing Data](/docs/usage/getting-started#merger-trees).
+
+## Catalogue Properties
+
+The output is similar to the `ROCKSTAR` catalogue, with extra parameters that connect the halos in time.
+
+| Variable | Units | Definition |
+| --- | --- | --- |
+| `id` | - | id of the halo in the merger tree |
+| `pid` | - | the next level up halo if the halo is a subhalo (otherwise -1) |
+| `upid` | - | the ID of the uppermost level of the halo if the halo is a subhalo (otherwise -1) |
+| `bfid` | - | breadth first order id |
+| `dfid` | - | depth first order id |
+| `origid` | - | original id as identified in Rockstar catalogue |
+| `lastprog_dfid` | - | last progenitor depth first id |
+| `snap` | - | snapshot |
+| `scale` | - | scale factor |
+| `desc_id` | - | descendant id |
+| `num_prog` | - | number of progenitors |
+| `phantom` | - | Nonzero if the halo is a "phantom" halo, i.e. a halo not found by Rockstar but inserted by consistent-trees to link timesteps |
+| `sam_mvir` | M☉/h | smoothed virial mass |
+| `mvir` | M☉/h | virial mass (Bryan & Norman prescription) (it is actually mgrav from Rockstar) |
+| `rvir` | kpc | virial radius (Bryan & Norman prescription) |
+| `rs` | kpc | scale radius |
+| `vrms` | km/s | rms velocity |
+| `mmp` | - | most massive progenitor |
+| `scale_of_last_MM` | - | scale factor of last major merger |
+| `vmax` | km/s | maximum circular velocity |
+| `posX` | kpc | x-position |
+| `posY` | kpc | y-position |
+| `posZ` | kpc | z-position |
+| `pecVX` | km/s | x-dir peculiar velocity |
+| `pecVY` | km/s | y-dir peculiar velocity |
+| `pecVZ` | km/s | z-dir peculiar velocity |
+| `Jx` |  | x-component angular momentum |
+| `Jy` |  | y-component angular momentum |
+| `Jz` |  | z-component angular momentum |
+| `spin` |  | spin parameter (Peebles version) |
+| `spin_bullock` |  | spin parameter (Bullock modified version) |
+| `m200c_all` | M☉/h | virial mass of all particles based on 200x critical density |
+| `m200b` | M☉/h | virial mass of all particles based on 200x background density |
+| `xoff` | kpc | Position offset parameter abs(center of mass position - halo position) |
+| `voff` | kpc | Velocity offset parameter abs(center of mass velocity - halo velocity) |
+| `b_to_a(500c)` | - | Halo ellipticity b/a |
+| `c_to_a(500c)` | - | Halo ellipticity c/a |
+| `A[x](500c)` |  | x-axis for ellipticity |
+| `A[y](500c)` |  | y-axis for ellipticity |
+| `A[z](500c)` |  | z-axis for ellipticity |
+| `T/abs(U)` | - | Virial ratio (kinetic/abs(potential)) |
