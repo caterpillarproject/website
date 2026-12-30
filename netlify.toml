@@ -1,4 +1,0 @@
-# The site is now built by Vercel. This stops Netlify from rebuilding, so its last
-# Hugo version stays up until the domain moves. Delete this file after that.
-[build]
-  ignore = "exit 0"
