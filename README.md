@@ -18,7 +18,7 @@ pnpm check:links  # needs the site running, see scripts/check-links.mjs
 | `lib/people.ts` | Team list |
 | `lib/shared.ts` | Site name, paper and Slack links |
 | `content/citations.json` | Papers citing the flagship paper, rewritten every Monday by `.github/workflows/citations.yml` |
-| `next.config.mjs` | Redirects from the old site and docs.caterpillarproject.org |
+| `next.config.mjs` | Redirects from the old site |
 | `public/files/` | Expansion factor lists linked from the docs |
 
 The previous Hugo site is in the git history before this version.
